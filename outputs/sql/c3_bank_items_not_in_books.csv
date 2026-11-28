@@ -1,0 +1,4 @@
+value_date,reference,description,credit,debit
+2026-10-27,UPI-UNKNOWN-7781,UPI credit - remitter not identified,23600.0,0.0
+2026-10-30,INT-OCT,Interest on sweep deposit,850.0,0.0
+2026-10-31,BANKCHG-OCT,Account maintenance + NEFT charges incl GST,0.0,1180.0

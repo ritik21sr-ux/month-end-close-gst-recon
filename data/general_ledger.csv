@@ -1,0 +1,1205 @@
+date,voucher,type,account,account_name,party,debit,credit,narration
+2026-10-01,OB-0001,Opening,1010,Bank - Current Account,,2500000.0,0.0,Opening balances 1 Oct 2026
+2026-10-01,OB-0001,Opening,1100,Trade Receivables,,2354600.0,0.0,Opening balances 1 Oct 2026
+2026-10-01,OB-0001,Opening,1200,Inventory,,1200000.0,0.0,Opening balances 1 Oct 2026
+2026-10-01,OB-0001,Opening,2000,Trade Payables,,0.0,1203600.0,Opening balances 1 Oct 2026
+2026-10-01,OB-0001,Opening,3000,Equity and Reserves,,0.0,4851000.0,Opening balances 1 Oct 2026
+2026-10-15,SI-10001,Sales,1100,Trade Receivables,Green Leaf Kitchen,59146.5,0.0,Sales invoice
+2026-10-15,SI-10001,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,56330.0,Sales invoice
+2026-10-15,SI-10001,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,1408.25,Sales invoice
+2026-10-15,SI-10001,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,1408.25,Sales invoice
+2026-10-18,SI-10002,Sales,1100,Trade Receivables,Salt Lake Diner,44971.5,0.0,Sales invoice
+2026-10-18,SI-10002,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,42830.0,Sales invoice
+2026-10-18,SI-10002,Sales,2100,Output CGST,Salt Lake Diner,0.0,1070.75,Sales invoice
+2026-10-18,SI-10002,Sales,2101,Output SGST,Salt Lake Diner,0.0,1070.75,Sales invoice
+2026-10-10,SI-10003,Sales,1100,Trade Receivables,Rasoi Corner,35805.0,0.0,Sales invoice
+2026-10-10,SI-10003,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,34100.0,Sales invoice
+2026-10-10,SI-10003,Sales,2100,Output CGST,Rasoi Corner,0.0,852.5,Sales invoice
+2026-10-10,SI-10003,Sales,2101,Output SGST,Rasoi Corner,0.0,852.5,Sales invoice
+2026-10-16,SI-10004,Sales,1100,Trade Receivables,Fish Fry Factory,36013.6,0.0,Sales invoice
+2026-10-16,SI-10004,Sales,4000,Sales - Foodservice,Fish Fry Factory,0.0,30520.0,Sales invoice
+2026-10-16,SI-10004,Sales,2100,Output CGST,Fish Fry Factory,0.0,2746.8,Sales invoice
+2026-10-16,SI-10004,Sales,2101,Output SGST,Fish Fry Factory,0.0,2746.8,Sales invoice
+2026-10-10,SI-10005,Sales,1100,Trade Receivables,New Town Eats,10206.0,0.0,Sales invoice
+2026-10-10,SI-10005,Sales,4000,Sales - Foodservice,New Town Eats,0.0,9720.0,Sales invoice
+2026-10-10,SI-10005,Sales,2100,Output CGST,New Town Eats,0.0,243.0,Sales invoice
+2026-10-10,SI-10005,Sales,2101,Output SGST,New Town Eats,0.0,243.0,Sales invoice
+2026-10-21,SI-10006,Sales,1100,Trade Receivables,Spice Story,33421.5,0.0,Sales invoice
+2026-10-21,SI-10006,Sales,4000,Sales - Foodservice,Spice Story,0.0,31830.0,Sales invoice
+2026-10-21,SI-10006,Sales,2100,Output CGST,Spice Story,0.0,795.75,Sales invoice
+2026-10-21,SI-10006,Sales,2101,Output SGST,Spice Story,0.0,795.75,Sales invoice
+2026-10-17,SI-10007,Sales,1100,Trade Receivables,Spice Story,58716.0,0.0,Sales invoice
+2026-10-17,SI-10007,Sales,4000,Sales - Foodservice,Spice Story,0.0,55920.0,Sales invoice
+2026-10-17,SI-10007,Sales,2100,Output CGST,Spice Story,0.0,1398.0,Sales invoice
+2026-10-17,SI-10007,Sales,2101,Output SGST,Spice Story,0.0,1398.0,Sales invoice
+2026-10-09,SI-10008,Sales,1100,Trade Receivables,Burger Lab Kolkata,36319.5,0.0,Sales invoice
+2026-10-09,SI-10008,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,34590.0,Sales invoice
+2026-10-09,SI-10008,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,864.75,Sales invoice
+2026-10-09,SI-10008,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,864.75,Sales invoice
+2026-10-27,SI-10009,Sales,1100,Trade Receivables,The Tiffin Room,43671.8,0.0,Sales invoice
+2026-10-27,SI-10009,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,37010.0,Sales invoice
+2026-10-27,SI-10009,Sales,2100,Output CGST,The Tiffin Room,0.0,3330.9,Sales invoice
+2026-10-27,SI-10009,Sales,2101,Output SGST,The Tiffin Room,0.0,3330.9,Sales invoice
+2026-10-30,SI-10010,Sales,1100,Trade Receivables,Bowl Theory Cafe,28874.6,0.0,Sales invoice
+2026-10-30,SI-10010,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,24470.0,Sales invoice
+2026-10-30,SI-10010,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,2202.3,Sales invoice
+2026-10-30,SI-10010,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,2202.3,Sales invoice
+2026-10-30,SI-10011,Sales,1100,Trade Receivables,Fish Fry Factory,46042.5,0.0,Sales invoice
+2026-10-30,SI-10011,Sales,4000,Sales - Foodservice,Fish Fry Factory,0.0,43850.0,Sales invoice
+2026-10-30,SI-10011,Sales,2100,Output CGST,Fish Fry Factory,0.0,1096.25,Sales invoice
+2026-10-30,SI-10011,Sales,2101,Output SGST,Fish Fry Factory,0.0,1096.25,Sales invoice
+2026-10-26,SI-10012,Sales,1100,Trade Receivables,Rasoi Corner,58737.0,0.0,Sales invoice
+2026-10-26,SI-10012,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,55940.0,Sales invoice
+2026-10-26,SI-10012,Sales,2100,Output CGST,Rasoi Corner,0.0,1398.5,Sales invoice
+2026-10-26,SI-10012,Sales,2101,Output SGST,Rasoi Corner,0.0,1398.5,Sales invoice
+2026-10-06,SI-10013,Sales,1100,Trade Receivables,Biryani Bari,38845.6,0.0,Sales invoice
+2026-10-06,SI-10013,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,32920.0,Sales invoice
+2026-10-06,SI-10013,Sales,2100,Output CGST,Biryani Bari,0.0,2962.8,Sales invoice
+2026-10-06,SI-10013,Sales,2101,Output SGST,Biryani Bari,0.0,2962.8,Sales invoice
+2026-10-03,SI-10014,Sales,1100,Trade Receivables,Green Leaf Kitchen,35616.0,0.0,Sales invoice
+2026-10-03,SI-10014,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,33920.0,Sales invoice
+2026-10-03,SI-10014,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,848.0,Sales invoice
+2026-10-03,SI-10014,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,848.0,Sales invoice
+2026-10-04,SI-10015,Sales,1100,Trade Receivables,Hooghly Grill House,30859.5,0.0,Sales invoice
+2026-10-04,SI-10015,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,29390.0,Sales invoice
+2026-10-04,SI-10015,Sales,2100,Output CGST,Hooghly Grill House,0.0,734.75,Sales invoice
+2026-10-04,SI-10015,Sales,2101,Output SGST,Hooghly Grill House,0.0,734.75,Sales invoice
+2026-10-15,SI-10016,Sales,1100,Trade Receivables,Spice Story,8410.5,0.0,Sales invoice
+2026-10-15,SI-10016,Sales,4000,Sales - Foodservice,Spice Story,0.0,8010.0,Sales invoice
+2026-10-15,SI-10016,Sales,2100,Output CGST,Spice Story,0.0,200.25,Sales invoice
+2026-10-15,SI-10016,Sales,2101,Output SGST,Spice Story,0.0,200.25,Sales invoice
+2026-10-19,SI-10017,Sales,1100,Trade Receivables,Rasoi Corner,14537.6,0.0,Sales invoice
+2026-10-19,SI-10017,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,12320.0,Sales invoice
+2026-10-19,SI-10017,Sales,2100,Output CGST,Rasoi Corner,0.0,1108.8,Sales invoice
+2026-10-19,SI-10017,Sales,2101,Output SGST,Rasoi Corner,0.0,1108.8,Sales invoice
+2026-10-26,SI-10018,Sales,1100,Trade Receivables,Hooghly Grill House,42315.0,0.0,Sales invoice
+2026-10-26,SI-10018,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,40300.0,Sales invoice
+2026-10-26,SI-10018,Sales,2100,Output CGST,Hooghly Grill House,0.0,1007.5,Sales invoice
+2026-10-26,SI-10018,Sales,2101,Output SGST,Hooghly Grill House,0.0,1007.5,Sales invoice
+2026-10-25,SI-10019,Sales,1100,Trade Receivables,Rasoi Corner,50456.8,0.0,Sales invoice
+2026-10-25,SI-10019,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,42760.0,Sales invoice
+2026-10-25,SI-10019,Sales,2100,Output CGST,Rasoi Corner,0.0,3848.4,Sales invoice
+2026-10-25,SI-10019,Sales,2101,Output SGST,Rasoi Corner,0.0,3848.4,Sales invoice
+2026-10-21,SI-10020,Sales,1100,Trade Receivables,Momo Street Co,25515.0,0.0,Sales invoice
+2026-10-21,SI-10020,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,24300.0,Sales invoice
+2026-10-21,SI-10020,Sales,2100,Output CGST,Momo Street Co,0.0,607.5,Sales invoice
+2026-10-21,SI-10020,Sales,2101,Output SGST,Momo Street Co,0.0,607.5,Sales invoice
+2026-10-19,SI-10021,Sales,1100,Trade Receivables,Chai and Chaat Hub,60270.0,0.0,Sales invoice
+2026-10-19,SI-10021,Sales,4000,Sales - Foodservice,Chai and Chaat Hub,0.0,57400.0,Sales invoice
+2026-10-19,SI-10021,Sales,2100,Output CGST,Chai and Chaat Hub,0.0,1435.0,Sales invoice
+2026-10-19,SI-10021,Sales,2101,Output SGST,Chai and Chaat Hub,0.0,1435.0,Sales invoice
+2026-10-16,SI-10022,Sales,1100,Trade Receivables,Burger Lab Kolkata,15760.5,0.0,Sales invoice
+2026-10-16,SI-10022,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,15010.0,Sales invoice
+2026-10-16,SI-10022,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,375.25,Sales invoice
+2026-10-16,SI-10022,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,375.25,Sales invoice
+2026-10-08,SI-10023,Sales,1100,Trade Receivables,The Tiffin Room,60721.5,0.0,Sales invoice
+2026-10-08,SI-10023,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,57830.0,Sales invoice
+2026-10-08,SI-10023,Sales,2100,Output CGST,The Tiffin Room,0.0,1445.75,Sales invoice
+2026-10-08,SI-10023,Sales,2101,Output SGST,The Tiffin Room,0.0,1445.75,Sales invoice
+2026-10-29,SI-10024,Sales,1100,Trade Receivables,Burger Lab Kolkata,13009.5,0.0,Sales invoice
+2026-10-29,SI-10024,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,12390.0,Sales invoice
+2026-10-29,SI-10024,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,309.75,Sales invoice
+2026-10-29,SI-10024,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,309.75,Sales invoice
+2026-10-22,SI-10025,Sales,1100,Trade Receivables,Park Lane Bistro,57513.2,0.0,Sales invoice
+2026-10-22,SI-10025,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,48740.0,Sales invoice
+2026-10-22,SI-10025,Sales,2100,Output CGST,Park Lane Bistro,0.0,4386.6,Sales invoice
+2026-10-22,SI-10025,Sales,2101,Output SGST,Park Lane Bistro,0.0,4386.6,Sales invoice
+2026-10-30,SI-10026,Sales,1100,Trade Receivables,Chai and Chaat Hub,30901.5,0.0,Sales invoice
+2026-10-30,SI-10026,Sales,4000,Sales - Foodservice,Chai and Chaat Hub,0.0,29430.0,Sales invoice
+2026-10-30,SI-10026,Sales,2100,Output CGST,Chai and Chaat Hub,0.0,735.75,Sales invoice
+2026-10-30,SI-10026,Sales,2101,Output SGST,Chai and Chaat Hub,0.0,735.75,Sales invoice
+2026-10-26,SI-10027,Sales,1100,Trade Receivables,Park Lane Bistro,19141.5,0.0,Sales invoice
+2026-10-26,SI-10027,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,18230.0,Sales invoice
+2026-10-26,SI-10027,Sales,2100,Output CGST,Park Lane Bistro,0.0,455.75,Sales invoice
+2026-10-26,SI-10027,Sales,2101,Output SGST,Park Lane Bistro,0.0,455.75,Sales invoice
+2026-10-01,SI-10028,Sales,1100,Trade Receivables,Kathi Junction,12411.0,0.0,Sales invoice
+2026-10-01,SI-10028,Sales,4000,Sales - Foodservice,Kathi Junction,0.0,11820.0,Sales invoice
+2026-10-01,SI-10028,Sales,2100,Output CGST,Kathi Junction,0.0,295.5,Sales invoice
+2026-10-01,SI-10028,Sales,2101,Output SGST,Kathi Junction,0.0,295.5,Sales invoice
+2026-10-27,SI-10029,Sales,1100,Trade Receivables,Momo Street Co,59430.0,0.0,Sales invoice
+2026-10-27,SI-10029,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,56600.0,Sales invoice
+2026-10-27,SI-10029,Sales,2100,Output CGST,Momo Street Co,0.0,1415.0,Sales invoice
+2026-10-27,SI-10029,Sales,2101,Output SGST,Momo Street Co,0.0,1415.0,Sales invoice
+2026-10-31,SI-10030,Sales,1100,Trade Receivables,Bowl Theory Cafe,34387.5,0.0,Sales invoice
+2026-10-31,SI-10030,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,32750.0,Sales invoice
+2026-10-31,SI-10030,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,818.75,Sales invoice
+2026-10-31,SI-10030,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,818.75,Sales invoice
+2026-10-22,SI-10031,Sales,1100,Trade Receivables,Salt Lake Diner,58306.5,0.0,Sales invoice
+2026-10-22,SI-10031,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,55530.0,Sales invoice
+2026-10-22,SI-10031,Sales,2100,Output CGST,Salt Lake Diner,0.0,1388.25,Sales invoice
+2026-10-22,SI-10031,Sales,2101,Output SGST,Salt Lake Diner,0.0,1388.25,Sales invoice
+2026-10-16,SI-10032,Sales,1100,Trade Receivables,The Tiffin Room,52353.0,0.0,Sales invoice
+2026-10-16,SI-10032,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,49860.0,Sales invoice
+2026-10-16,SI-10032,Sales,2100,Output CGST,The Tiffin Room,0.0,1246.5,Sales invoice
+2026-10-16,SI-10032,Sales,2101,Output SGST,The Tiffin Room,0.0,1246.5,Sales invoice
+2026-10-05,SI-10033,Sales,1100,Trade Receivables,Chai and Chaat Hub,32077.5,0.0,Sales invoice
+2026-10-05,SI-10033,Sales,4000,Sales - Foodservice,Chai and Chaat Hub,0.0,30550.0,Sales invoice
+2026-10-05,SI-10033,Sales,2100,Output CGST,Chai and Chaat Hub,0.0,763.75,Sales invoice
+2026-10-05,SI-10033,Sales,2101,Output SGST,Chai and Chaat Hub,0.0,763.75,Sales invoice
+2026-10-11,SI-10034,Sales,1100,Trade Receivables,The Tiffin Room,45444.0,0.0,Sales invoice
+2026-10-11,SI-10034,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,43280.0,Sales invoice
+2026-10-11,SI-10034,Sales,2100,Output CGST,The Tiffin Room,0.0,1082.0,Sales invoice
+2026-10-11,SI-10034,Sales,2101,Output SGST,The Tiffin Room,0.0,1082.0,Sales invoice
+2026-10-03,SI-10035,Sales,1100,Trade Receivables,Rasoi Corner,19078.5,0.0,Sales invoice
+2026-10-03,SI-10035,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,18170.0,Sales invoice
+2026-10-03,SI-10035,Sales,2100,Output CGST,Rasoi Corner,0.0,454.25,Sales invoice
+2026-10-03,SI-10035,Sales,2101,Output SGST,Rasoi Corner,0.0,454.25,Sales invoice
+2026-10-30,SI-10036,Sales,1100,Trade Receivables,Park Lane Bistro,38146.5,0.0,Sales invoice
+2026-10-30,SI-10036,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,36330.0,Sales invoice
+2026-10-30,SI-10036,Sales,2100,Output CGST,Park Lane Bistro,0.0,908.25,Sales invoice
+2026-10-30,SI-10036,Sales,2101,Output SGST,Park Lane Bistro,0.0,908.25,Sales invoice
+2026-10-27,SI-10037,Sales,1100,Trade Receivables,Bowl Theory Cafe,49602.0,0.0,Sales invoice
+2026-10-27,SI-10037,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,47240.0,Sales invoice
+2026-10-27,SI-10037,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,1181.0,Sales invoice
+2026-10-27,SI-10037,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,1181.0,Sales invoice
+2026-10-07,SI-10038,Sales,1100,Trade Receivables,The Tiffin Room,56332.5,0.0,Sales invoice
+2026-10-07,SI-10038,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,53650.0,Sales invoice
+2026-10-07,SI-10038,Sales,2100,Output CGST,The Tiffin Room,0.0,1341.25,Sales invoice
+2026-10-07,SI-10038,Sales,2101,Output SGST,The Tiffin Room,0.0,1341.25,Sales invoice
+2026-10-05,SI-10039,Sales,1100,Trade Receivables,Green Leaf Kitchen,51282.0,0.0,Sales invoice
+2026-10-05,SI-10039,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,48840.0,Sales invoice
+2026-10-05,SI-10039,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,1221.0,Sales invoice
+2026-10-05,SI-10039,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,1221.0,Sales invoice
+2026-10-17,SI-10040,Sales,1100,Trade Receivables,Spice Story,19281.2,0.0,Sales invoice
+2026-10-17,SI-10040,Sales,4000,Sales - Foodservice,Spice Story,0.0,16340.0,Sales invoice
+2026-10-17,SI-10040,Sales,2100,Output CGST,Spice Story,0.0,1470.6,Sales invoice
+2026-10-17,SI-10040,Sales,2101,Output SGST,Spice Story,0.0,1470.6,Sales invoice
+2026-10-28,SI-10041,Sales,1100,Trade Receivables,Park Lane Bistro,31626.0,0.0,Sales invoice
+2026-10-28,SI-10041,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,30120.0,Sales invoice
+2026-10-28,SI-10041,Sales,2100,Output CGST,Park Lane Bistro,0.0,753.0,Sales invoice
+2026-10-28,SI-10041,Sales,2101,Output SGST,Park Lane Bistro,0.0,753.0,Sales invoice
+2026-10-14,SI-10042,Sales,1100,Trade Receivables,New Town Eats,25053.0,0.0,Sales invoice
+2026-10-14,SI-10042,Sales,4000,Sales - Foodservice,New Town Eats,0.0,23860.0,Sales invoice
+2026-10-14,SI-10042,Sales,2100,Output CGST,New Town Eats,0.0,596.5,Sales invoice
+2026-10-14,SI-10042,Sales,2101,Output SGST,New Town Eats,0.0,596.5,Sales invoice
+2026-10-12,SI-10043,Sales,1100,Trade Receivables,Park Lane Bistro,35574.0,0.0,Sales invoice
+2026-10-12,SI-10043,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,33880.0,Sales invoice
+2026-10-12,SI-10043,Sales,2100,Output CGST,Park Lane Bistro,0.0,847.0,Sales invoice
+2026-10-12,SI-10043,Sales,2101,Output SGST,Park Lane Bistro,0.0,847.0,Sales invoice
+2026-10-25,SI-10044,Sales,1100,Trade Receivables,New Town Eats,33936.0,0.0,Sales invoice
+2026-10-25,SI-10044,Sales,4000,Sales - Foodservice,New Town Eats,0.0,32320.0,Sales invoice
+2026-10-25,SI-10044,Sales,2100,Output CGST,New Town Eats,0.0,808.0,Sales invoice
+2026-10-25,SI-10044,Sales,2101,Output SGST,New Town Eats,0.0,808.0,Sales invoice
+2026-10-11,SI-10045,Sales,1100,Trade Receivables,Rasoi Corner,14962.5,0.0,Sales invoice
+2026-10-11,SI-10045,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,14250.0,Sales invoice
+2026-10-11,SI-10045,Sales,2100,Output CGST,Rasoi Corner,0.0,356.25,Sales invoice
+2026-10-11,SI-10045,Sales,2101,Output SGST,Rasoi Corner,0.0,356.25,Sales invoice
+2026-10-26,SI-10046,Sales,1100,Trade Receivables,Rasoi Corner,52962.0,0.0,Sales invoice
+2026-10-26,SI-10046,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,50440.0,Sales invoice
+2026-10-26,SI-10046,Sales,2100,Output CGST,Rasoi Corner,0.0,1261.0,Sales invoice
+2026-10-26,SI-10046,Sales,2101,Output SGST,Rasoi Corner,0.0,1261.0,Sales invoice
+2026-10-28,SI-10047,Sales,1100,Trade Receivables,Hooghly Grill House,60469.5,0.0,Sales invoice
+2026-10-28,SI-10047,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,57590.0,Sales invoice
+2026-10-28,SI-10047,Sales,2100,Output CGST,Hooghly Grill House,0.0,1439.75,Sales invoice
+2026-10-28,SI-10047,Sales,2101,Output SGST,Hooghly Grill House,0.0,1439.75,Sales invoice
+2026-10-29,SI-10048,Sales,1100,Trade Receivables,The Tiffin Room,30681.0,0.0,Sales invoice
+2026-10-29,SI-10048,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,29220.0,Sales invoice
+2026-10-29,SI-10048,Sales,2100,Output CGST,The Tiffin Room,0.0,730.5,Sales invoice
+2026-10-29,SI-10048,Sales,2101,Output SGST,The Tiffin Room,0.0,730.5,Sales invoice
+2026-10-26,SI-10049,Sales,1100,Trade Receivables,New Town Eats,50574.8,0.0,Sales invoice
+2026-10-26,SI-10049,Sales,4000,Sales - Foodservice,New Town Eats,0.0,42860.0,Sales invoice
+2026-10-26,SI-10049,Sales,2100,Output CGST,New Town Eats,0.0,3857.4,Sales invoice
+2026-10-26,SI-10049,Sales,2101,Output SGST,New Town Eats,0.0,3857.4,Sales invoice
+2026-10-31,SI-10050,Sales,1100,Trade Receivables,Bowl Theory Cafe,16957.5,0.0,Sales invoice
+2026-10-31,SI-10050,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,16150.0,Sales invoice
+2026-10-31,SI-10050,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,403.75,Sales invoice
+2026-10-31,SI-10050,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,403.75,Sales invoice
+2026-10-18,SI-10051,Sales,1100,Trade Receivables,Green Leaf Kitchen,37800.0,0.0,Sales invoice
+2026-10-18,SI-10051,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,36000.0,Sales invoice
+2026-10-18,SI-10051,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,900.0,Sales invoice
+2026-10-18,SI-10051,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,900.0,Sales invoice
+2026-10-04,SI-10052,Sales,1100,Trade Receivables,Chai and Chaat Hub,38745.0,0.0,Sales invoice
+2026-10-04,SI-10052,Sales,4000,Sales - Foodservice,Chai and Chaat Hub,0.0,36900.0,Sales invoice
+2026-10-04,SI-10052,Sales,2100,Output CGST,Chai and Chaat Hub,0.0,922.5,Sales invoice
+2026-10-04,SI-10052,Sales,2101,Output SGST,Chai and Chaat Hub,0.0,922.5,Sales invoice
+2026-10-19,SI-10053,Sales,1100,Trade Receivables,Burger Lab Kolkata,24486.0,0.0,Sales invoice
+2026-10-19,SI-10053,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,23320.0,Sales invoice
+2026-10-19,SI-10053,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,583.0,Sales invoice
+2026-10-19,SI-10053,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,583.0,Sales invoice
+2026-10-09,SI-10054,Sales,1100,Trade Receivables,Green Leaf Kitchen,13944.0,0.0,Sales invoice
+2026-10-09,SI-10054,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,13280.0,Sales invoice
+2026-10-09,SI-10054,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,332.0,Sales invoice
+2026-10-09,SI-10054,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,332.0,Sales invoice
+2026-10-09,SI-10055,Sales,1100,Trade Receivables,Kathi Junction,19953.8,0.0,Sales invoice
+2026-10-09,SI-10055,Sales,4000,Sales - Foodservice,Kathi Junction,0.0,16910.0,Sales invoice
+2026-10-09,SI-10055,Sales,2100,Output CGST,Kathi Junction,0.0,1521.9,Sales invoice
+2026-10-09,SI-10055,Sales,2101,Output SGST,Kathi Junction,0.0,1521.9,Sales invoice
+2026-10-22,SI-10056,Sales,1100,Trade Receivables,Bowl Theory Cafe,47838.0,0.0,Sales invoice
+2026-10-22,SI-10056,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,45560.0,Sales invoice
+2026-10-22,SI-10056,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,1139.0,Sales invoice
+2026-10-22,SI-10056,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,1139.0,Sales invoice
+2026-10-06,SI-10057,Sales,1100,Trade Receivables,Green Leaf Kitchen,36057.0,0.0,Sales invoice
+2026-10-06,SI-10057,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,34340.0,Sales invoice
+2026-10-06,SI-10057,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,858.5,Sales invoice
+2026-10-06,SI-10057,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,858.5,Sales invoice
+2026-10-09,SI-10058,Sales,1100,Trade Receivables,Chai and Chaat Hub,27293.4,0.0,Sales invoice
+2026-10-09,SI-10058,Sales,4000,Sales - Foodservice,Chai and Chaat Hub,0.0,23130.0,Sales invoice
+2026-10-09,SI-10058,Sales,2100,Output CGST,Chai and Chaat Hub,0.0,2081.7,Sales invoice
+2026-10-09,SI-10058,Sales,2101,Output SGST,Chai and Chaat Hub,0.0,2081.7,Sales invoice
+2026-10-11,SI-10059,Sales,1100,Trade Receivables,Park Lane Bistro,11833.5,0.0,Sales invoice
+2026-10-11,SI-10059,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,11270.0,Sales invoice
+2026-10-11,SI-10059,Sales,2100,Output CGST,Park Lane Bistro,0.0,281.75,Sales invoice
+2026-10-11,SI-10059,Sales,2101,Output SGST,Park Lane Bistro,0.0,281.75,Sales invoice
+2026-10-14,SI-10060,Sales,1100,Trade Receivables,New Town Eats,57100.2,0.0,Sales invoice
+2026-10-14,SI-10060,Sales,4000,Sales - Foodservice,New Town Eats,0.0,48390.0,Sales invoice
+2026-10-14,SI-10060,Sales,2100,Output CGST,New Town Eats,0.0,4355.1,Sales invoice
+2026-10-14,SI-10060,Sales,2101,Output SGST,New Town Eats,0.0,4355.1,Sales invoice
+2026-10-14,SI-10061,Sales,1100,Trade Receivables,Bowl Theory Cafe,21241.5,0.0,Sales invoice
+2026-10-14,SI-10061,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,20230.0,Sales invoice
+2026-10-14,SI-10061,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,505.75,Sales invoice
+2026-10-14,SI-10061,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,505.75,Sales invoice
+2026-10-10,SI-10062,Sales,1100,Trade Receivables,Kathi Junction,39039.0,0.0,Sales invoice
+2026-10-10,SI-10062,Sales,4000,Sales - Foodservice,Kathi Junction,0.0,37180.0,Sales invoice
+2026-10-10,SI-10062,Sales,2100,Output CGST,Kathi Junction,0.0,929.5,Sales invoice
+2026-10-10,SI-10062,Sales,2101,Output SGST,Kathi Junction,0.0,929.5,Sales invoice
+2026-10-30,SI-10063,Sales,1100,Trade Receivables,New Town Eats,50977.5,0.0,Sales invoice
+2026-10-30,SI-10063,Sales,4000,Sales - Foodservice,New Town Eats,0.0,48550.0,Sales invoice
+2026-10-30,SI-10063,Sales,2100,Output CGST,New Town Eats,0.0,1213.75,Sales invoice
+2026-10-30,SI-10063,Sales,2101,Output SGST,New Town Eats,0.0,1213.75,Sales invoice
+2026-10-20,SI-10064,Sales,1100,Trade Receivables,Green Leaf Kitchen,41989.5,0.0,Sales invoice
+2026-10-20,SI-10064,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,39990.0,Sales invoice
+2026-10-20,SI-10064,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,999.75,Sales invoice
+2026-10-20,SI-10064,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,999.75,Sales invoice
+2026-10-30,SI-10065,Sales,1100,Trade Receivables,Biryani Bari,20170.5,0.0,Sales invoice
+2026-10-30,SI-10065,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,19210.0,Sales invoice
+2026-10-30,SI-10065,Sales,2100,Output CGST,Biryani Bari,0.0,480.25,Sales invoice
+2026-10-30,SI-10065,Sales,2101,Output SGST,Biryani Bari,0.0,480.25,Sales invoice
+2026-10-15,SI-10066,Sales,1100,Trade Receivables,Biryani Bari,63342.4,0.0,Sales invoice
+2026-10-15,SI-10066,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,53680.0,Sales invoice
+2026-10-15,SI-10066,Sales,2100,Output CGST,Biryani Bari,0.0,4831.2,Sales invoice
+2026-10-15,SI-10066,Sales,2101,Output SGST,Biryani Bari,0.0,4831.2,Sales invoice
+2026-10-22,SI-10067,Sales,1100,Trade Receivables,Momo Street Co,51247.4,0.0,Sales invoice
+2026-10-22,SI-10067,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,43430.0,Sales invoice
+2026-10-22,SI-10067,Sales,2100,Output CGST,Momo Street Co,0.0,3908.7,Sales invoice
+2026-10-22,SI-10067,Sales,2101,Output SGST,Momo Street Co,0.0,3908.7,Sales invoice
+2026-10-30,SI-10068,Sales,1100,Trade Receivables,Salt Lake Diner,60112.5,0.0,Sales invoice
+2026-10-30,SI-10068,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,57250.0,Sales invoice
+2026-10-30,SI-10068,Sales,2100,Output CGST,Salt Lake Diner,0.0,1431.25,Sales invoice
+2026-10-30,SI-10068,Sales,2101,Output SGST,Salt Lake Diner,0.0,1431.25,Sales invoice
+2026-10-12,SI-10069,Sales,1100,Trade Receivables,Bowl Theory Cafe,32245.5,0.0,Sales invoice
+2026-10-12,SI-10069,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,30710.0,Sales invoice
+2026-10-12,SI-10069,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,767.75,Sales invoice
+2026-10-12,SI-10069,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,767.75,Sales invoice
+2026-10-01,SI-10070,Sales,1100,Trade Receivables,Salt Lake Diner,24213.0,0.0,Sales invoice
+2026-10-01,SI-10070,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,23060.0,Sales invoice
+2026-10-01,SI-10070,Sales,2100,Output CGST,Salt Lake Diner,0.0,576.5,Sales invoice
+2026-10-01,SI-10070,Sales,2101,Output SGST,Salt Lake Diner,0.0,576.5,Sales invoice
+2026-10-31,SI-10071,Sales,1100,Trade Receivables,Fish Fry Factory,15078.0,0.0,Sales invoice
+2026-10-31,SI-10071,Sales,4000,Sales - Foodservice,Fish Fry Factory,0.0,14360.0,Sales invoice
+2026-10-31,SI-10071,Sales,2100,Output CGST,Fish Fry Factory,0.0,359.0,Sales invoice
+2026-10-31,SI-10071,Sales,2101,Output SGST,Fish Fry Factory,0.0,359.0,Sales invoice
+2026-10-25,SI-10072,Sales,1100,Trade Receivables,Biryani Bari,57697.5,0.0,Sales invoice
+2026-10-25,SI-10072,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,54950.0,Sales invoice
+2026-10-25,SI-10072,Sales,2100,Output CGST,Biryani Bari,0.0,1373.75,Sales invoice
+2026-10-25,SI-10072,Sales,2101,Output SGST,Biryani Bari,0.0,1373.75,Sales invoice
+2026-10-18,SI-10073,Sales,1100,Trade Receivables,Momo Street Co,11466.0,0.0,Sales invoice
+2026-10-18,SI-10073,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,10920.0,Sales invoice
+2026-10-18,SI-10073,Sales,2100,Output CGST,Momo Street Co,0.0,273.0,Sales invoice
+2026-10-18,SI-10073,Sales,2101,Output SGST,Momo Street Co,0.0,273.0,Sales invoice
+2026-10-04,SI-10074,Sales,1100,Trade Receivables,Park Lane Bistro,14857.5,0.0,Sales invoice
+2026-10-04,SI-10074,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,14150.0,Sales invoice
+2026-10-04,SI-10074,Sales,2100,Output CGST,Park Lane Bistro,0.0,353.75,Sales invoice
+2026-10-04,SI-10074,Sales,2101,Output SGST,Park Lane Bistro,0.0,353.75,Sales invoice
+2026-10-05,SI-10075,Sales,1100,Trade Receivables,Rasoi Corner,43774.5,0.0,Sales invoice
+2026-10-05,SI-10075,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,41690.0,Sales invoice
+2026-10-05,SI-10075,Sales,2100,Output CGST,Rasoi Corner,0.0,1042.25,Sales invoice
+2026-10-05,SI-10075,Sales,2101,Output SGST,Rasoi Corner,0.0,1042.25,Sales invoice
+2026-10-21,SI-10076,Sales,1100,Trade Receivables,Salt Lake Diner,39963.0,0.0,Sales invoice
+2026-10-21,SI-10076,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,38060.0,Sales invoice
+2026-10-21,SI-10076,Sales,2100,Output CGST,Salt Lake Diner,0.0,951.5,Sales invoice
+2026-10-21,SI-10076,Sales,2101,Output SGST,Salt Lake Diner,0.0,951.5,Sales invoice
+2026-10-12,SI-10077,Sales,1100,Trade Receivables,Biryani Bari,21462.0,0.0,Sales invoice
+2026-10-12,SI-10077,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,20440.0,Sales invoice
+2026-10-12,SI-10077,Sales,2100,Output CGST,Biryani Bari,0.0,511.0,Sales invoice
+2026-10-12,SI-10077,Sales,2101,Output SGST,Biryani Bari,0.0,511.0,Sales invoice
+2026-10-14,SI-10078,Sales,1100,Trade Receivables,Green Leaf Kitchen,15235.5,0.0,Sales invoice
+2026-10-14,SI-10078,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,14510.0,Sales invoice
+2026-10-14,SI-10078,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,362.75,Sales invoice
+2026-10-14,SI-10078,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,362.75,Sales invoice
+2026-10-18,SI-10079,Sales,1100,Trade Receivables,Bowl Theory Cafe,59430.0,0.0,Sales invoice
+2026-10-18,SI-10079,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,56600.0,Sales invoice
+2026-10-18,SI-10079,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,1415.0,Sales invoice
+2026-10-18,SI-10079,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,1415.0,Sales invoice
+2026-10-22,SI-10080,Sales,1100,Trade Receivables,Rasoi Corner,22323.0,0.0,Sales invoice
+2026-10-22,SI-10080,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,21260.0,Sales invoice
+2026-10-22,SI-10080,Sales,2100,Output CGST,Rasoi Corner,0.0,531.5,Sales invoice
+2026-10-22,SI-10080,Sales,2101,Output SGST,Rasoi Corner,0.0,531.5,Sales invoice
+2026-10-05,SI-10081,Sales,1100,Trade Receivables,Hooghly Grill House,23520.0,0.0,Sales invoice
+2026-10-05,SI-10081,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,22400.0,Sales invoice
+2026-10-05,SI-10081,Sales,2100,Output CGST,Hooghly Grill House,0.0,560.0,Sales invoice
+2026-10-05,SI-10081,Sales,2101,Output SGST,Hooghly Grill House,0.0,560.0,Sales invoice
+2026-10-16,SI-10082,Sales,1100,Trade Receivables,Biryani Bari,25588.5,0.0,Sales invoice
+2026-10-16,SI-10082,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,24370.0,Sales invoice
+2026-10-16,SI-10082,Sales,2100,Output CGST,Biryani Bari,0.0,609.25,Sales invoice
+2026-10-16,SI-10082,Sales,2101,Output SGST,Biryani Bari,0.0,609.25,Sales invoice
+2026-10-31,SI-10083,Sales,1100,Trade Receivables,Green Leaf Kitchen,54243.0,0.0,Sales invoice
+2026-10-31,SI-10083,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,51660.0,Sales invoice
+2026-10-31,SI-10083,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,1291.5,Sales invoice
+2026-10-31,SI-10083,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,1291.5,Sales invoice
+2026-10-18,SI-10084,Sales,1100,Trade Receivables,Bowl Theory Cafe,60889.5,0.0,Sales invoice
+2026-10-18,SI-10084,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,57990.0,Sales invoice
+2026-10-18,SI-10084,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,1449.75,Sales invoice
+2026-10-18,SI-10084,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,1449.75,Sales invoice
+2026-10-17,SI-10085,Sales,1100,Trade Receivables,New Town Eats,42966.0,0.0,Sales invoice
+2026-10-17,SI-10085,Sales,4000,Sales - Foodservice,New Town Eats,0.0,40920.0,Sales invoice
+2026-10-17,SI-10085,Sales,2100,Output CGST,New Town Eats,0.0,1023.0,Sales invoice
+2026-10-17,SI-10085,Sales,2101,Output SGST,New Town Eats,0.0,1023.0,Sales invoice
+2026-10-25,SI-10086,Sales,1100,Trade Receivables,Burger Lab Kolkata,44320.5,0.0,Sales invoice
+2026-10-25,SI-10086,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,42210.0,Sales invoice
+2026-10-25,SI-10086,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,1055.25,Sales invoice
+2026-10-25,SI-10086,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,1055.25,Sales invoice
+2026-10-01,SI-10087,Sales,1100,Trade Receivables,Green Leaf Kitchen,38314.6,0.0,Sales invoice
+2026-10-01,SI-10087,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,32470.0,Sales invoice
+2026-10-01,SI-10087,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,2922.3,Sales invoice
+2026-10-01,SI-10087,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,2922.3,Sales invoice
+2026-10-08,SI-10088,Sales,1100,Trade Receivables,Green Leaf Kitchen,16632.0,0.0,Sales invoice
+2026-10-08,SI-10088,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,15840.0,Sales invoice
+2026-10-08,SI-10088,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,396.0,Sales invoice
+2026-10-08,SI-10088,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,396.0,Sales invoice
+2026-10-24,SI-10089,Sales,1100,Trade Receivables,Spice Story,52840.4,0.0,Sales invoice
+2026-10-24,SI-10089,Sales,4000,Sales - Foodservice,Spice Story,0.0,44780.0,Sales invoice
+2026-10-24,SI-10089,Sales,2100,Output CGST,Spice Story,0.0,4030.2,Sales invoice
+2026-10-24,SI-10089,Sales,2101,Output SGST,Spice Story,0.0,4030.2,Sales invoice
+2026-10-12,SI-10090,Sales,1100,Trade Receivables,Fish Fry Factory,53665.5,0.0,Sales invoice
+2026-10-12,SI-10090,Sales,4000,Sales - Foodservice,Fish Fry Factory,0.0,51110.0,Sales invoice
+2026-10-12,SI-10090,Sales,2100,Output CGST,Fish Fry Factory,0.0,1277.75,Sales invoice
+2026-10-12,SI-10090,Sales,2101,Output SGST,Fish Fry Factory,0.0,1277.75,Sales invoice
+2026-10-11,SI-10091,Sales,1100,Trade Receivables,New Town Eats,28003.5,0.0,Sales invoice
+2026-10-11,SI-10091,Sales,4000,Sales - Foodservice,New Town Eats,0.0,26670.0,Sales invoice
+2026-10-11,SI-10091,Sales,2100,Output CGST,New Town Eats,0.0,666.75,Sales invoice
+2026-10-11,SI-10091,Sales,2101,Output SGST,New Town Eats,0.0,666.75,Sales invoice
+2026-10-21,SI-10092,Sales,1100,Trade Receivables,The Tiffin Room,34282.5,0.0,Sales invoice
+2026-10-21,SI-10092,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,32650.0,Sales invoice
+2026-10-21,SI-10092,Sales,2100,Output CGST,The Tiffin Room,0.0,816.25,Sales invoice
+2026-10-21,SI-10092,Sales,2101,Output SGST,The Tiffin Room,0.0,816.25,Sales invoice
+2026-10-26,SI-10093,Sales,1100,Trade Receivables,Green Leaf Kitchen,18658.5,0.0,Sales invoice
+2026-10-26,SI-10093,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,17770.0,Sales invoice
+2026-10-26,SI-10093,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,444.25,Sales invoice
+2026-10-26,SI-10093,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,444.25,Sales invoice
+2026-10-21,SI-10094,Sales,1100,Trade Receivables,Biryani Bari,57204.0,0.0,Sales invoice
+2026-10-21,SI-10094,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,54480.0,Sales invoice
+2026-10-21,SI-10094,Sales,2100,Output CGST,Biryani Bari,0.0,1362.0,Sales invoice
+2026-10-21,SI-10094,Sales,2101,Output SGST,Biryani Bari,0.0,1362.0,Sales invoice
+2026-10-31,SI-10095,Sales,1100,Trade Receivables,Momo Street Co,60675.6,0.0,Sales invoice
+2026-10-31,SI-10095,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,51420.0,Sales invoice
+2026-10-31,SI-10095,Sales,2100,Output CGST,Momo Street Co,0.0,4627.8,Sales invoice
+2026-10-31,SI-10095,Sales,2101,Output SGST,Momo Street Co,0.0,4627.8,Sales invoice
+2026-10-23,SI-10096,Sales,1100,Trade Receivables,Biryani Bari,43291.5,0.0,Sales invoice
+2026-10-23,SI-10096,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,41230.0,Sales invoice
+2026-10-23,SI-10096,Sales,2100,Output CGST,Biryani Bari,0.0,1030.75,Sales invoice
+2026-10-23,SI-10096,Sales,2101,Output SGST,Biryani Bari,0.0,1030.75,Sales invoice
+2026-10-03,SI-10097,Sales,1100,Trade Receivables,Salt Lake Diner,48310.5,0.0,Sales invoice
+2026-10-03,SI-10097,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,46010.0,Sales invoice
+2026-10-03,SI-10097,Sales,2100,Output CGST,Salt Lake Diner,0.0,1150.25,Sales invoice
+2026-10-03,SI-10097,Sales,2101,Output SGST,Salt Lake Diner,0.0,1150.25,Sales invoice
+2026-10-05,SI-10098,Sales,1100,Trade Receivables,Burger Lab Kolkata,62937.0,0.0,Sales invoice
+2026-10-05,SI-10098,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,59940.0,Sales invoice
+2026-10-05,SI-10098,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,1498.5,Sales invoice
+2026-10-05,SI-10098,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,1498.5,Sales invoice
+2026-10-01,SI-10099,Sales,1100,Trade Receivables,Rasoi Corner,54736.5,0.0,Sales invoice
+2026-10-01,SI-10099,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,52130.0,Sales invoice
+2026-10-01,SI-10099,Sales,2100,Output CGST,Rasoi Corner,0.0,1303.25,Sales invoice
+2026-10-01,SI-10099,Sales,2101,Output SGST,Rasoi Corner,0.0,1303.25,Sales invoice
+2026-10-19,SI-10100,Sales,1100,Trade Receivables,Salt Lake Diner,60574.5,0.0,Sales invoice
+2026-10-19,SI-10100,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,57690.0,Sales invoice
+2026-10-19,SI-10100,Sales,2100,Output CGST,Salt Lake Diner,0.0,1442.25,Sales invoice
+2026-10-19,SI-10100,Sales,2101,Output SGST,Salt Lake Diner,0.0,1442.25,Sales invoice
+2026-10-13,SI-10101,Sales,1100,Trade Receivables,Rasoi Corner,41134.8,0.0,Sales invoice
+2026-10-13,SI-10101,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,34860.0,Sales invoice
+2026-10-13,SI-10101,Sales,2100,Output CGST,Rasoi Corner,0.0,3137.4,Sales invoice
+2026-10-13,SI-10101,Sales,2101,Output SGST,Rasoi Corner,0.0,3137.4,Sales invoice
+2026-10-21,SI-10102,Sales,1100,Trade Receivables,Green Leaf Kitchen,36183.0,0.0,Sales invoice
+2026-10-21,SI-10102,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,34460.0,Sales invoice
+2026-10-21,SI-10102,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,861.5,Sales invoice
+2026-10-21,SI-10102,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,861.5,Sales invoice
+2026-10-03,SI-10103,Sales,1100,Trade Receivables,Park Lane Bistro,26617.5,0.0,Sales invoice
+2026-10-03,SI-10103,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,25350.0,Sales invoice
+2026-10-03,SI-10103,Sales,2100,Output CGST,Park Lane Bistro,0.0,633.75,Sales invoice
+2026-10-03,SI-10103,Sales,2101,Output SGST,Park Lane Bistro,0.0,633.75,Sales invoice
+2026-10-09,SI-10104,Sales,1100,Trade Receivables,Salt Lake Diner,40761.0,0.0,Sales invoice
+2026-10-09,SI-10104,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,38820.0,Sales invoice
+2026-10-09,SI-10104,Sales,2100,Output CGST,Salt Lake Diner,0.0,970.5,Sales invoice
+2026-10-09,SI-10104,Sales,2101,Output SGST,Salt Lake Diner,0.0,970.5,Sales invoice
+2026-10-26,SI-10105,Sales,1100,Trade Receivables,Hooghly Grill House,24391.5,0.0,Sales invoice
+2026-10-26,SI-10105,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,23230.0,Sales invoice
+2026-10-26,SI-10105,Sales,2100,Output CGST,Hooghly Grill House,0.0,580.75,Sales invoice
+2026-10-26,SI-10105,Sales,2101,Output SGST,Hooghly Grill House,0.0,580.75,Sales invoice
+2026-10-18,SI-10106,Sales,1100,Trade Receivables,Salt Lake Diner,61509.0,0.0,Sales invoice
+2026-10-18,SI-10106,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,58580.0,Sales invoice
+2026-10-18,SI-10106,Sales,2100,Output CGST,Salt Lake Diner,0.0,1464.5,Sales invoice
+2026-10-18,SI-10106,Sales,2101,Output SGST,Salt Lake Diner,0.0,1464.5,Sales invoice
+2026-10-07,SI-10107,Sales,1100,Trade Receivables,Burger Lab Kolkata,54663.0,0.0,Sales invoice
+2026-10-07,SI-10107,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,52060.0,Sales invoice
+2026-10-07,SI-10107,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,1301.5,Sales invoice
+2026-10-07,SI-10107,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,1301.5,Sales invoice
+2026-10-21,SI-10108,Sales,1100,Trade Receivables,The Tiffin Room,31258.2,0.0,Sales invoice
+2026-10-21,SI-10108,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,26490.0,Sales invoice
+2026-10-21,SI-10108,Sales,2100,Output CGST,The Tiffin Room,0.0,2384.1,Sales invoice
+2026-10-21,SI-10108,Sales,2101,Output SGST,The Tiffin Room,0.0,2384.1,Sales invoice
+2026-10-25,SI-10109,Sales,1100,Trade Receivables,Spice Story,56280.0,0.0,Sales invoice
+2026-10-25,SI-10109,Sales,4000,Sales - Foodservice,Spice Story,0.0,53600.0,Sales invoice
+2026-10-25,SI-10109,Sales,2100,Output CGST,Spice Story,0.0,1340.0,Sales invoice
+2026-10-25,SI-10109,Sales,2101,Output SGST,Spice Story,0.0,1340.0,Sales invoice
+2026-10-18,SI-10110,Sales,1100,Trade Receivables,Park Lane Bistro,10006.5,0.0,Sales invoice
+2026-10-18,SI-10110,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,9530.0,Sales invoice
+2026-10-18,SI-10110,Sales,2100,Output CGST,Park Lane Bistro,0.0,238.25,Sales invoice
+2026-10-18,SI-10110,Sales,2101,Output SGST,Park Lane Bistro,0.0,238.25,Sales invoice
+2026-10-11,SI-10111,Sales,1100,Trade Receivables,Rasoi Corner,9954.0,0.0,Sales invoice
+2026-10-11,SI-10111,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,9480.0,Sales invoice
+2026-10-11,SI-10111,Sales,2100,Output CGST,Rasoi Corner,0.0,237.0,Sales invoice
+2026-10-11,SI-10111,Sales,2101,Output SGST,Rasoi Corner,0.0,237.0,Sales invoice
+2026-10-04,SI-10112,Sales,1100,Trade Receivables,Rasoi Corner,46861.5,0.0,Sales invoice
+2026-10-04,SI-10112,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,44630.0,Sales invoice
+2026-10-04,SI-10112,Sales,2100,Output CGST,Rasoi Corner,0.0,1115.75,Sales invoice
+2026-10-04,SI-10112,Sales,2101,Output SGST,Rasoi Corner,0.0,1115.75,Sales invoice
+2026-10-25,SI-10113,Sales,1100,Trade Receivables,Bowl Theory Cafe,13345.8,0.0,Sales invoice
+2026-10-25,SI-10113,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,11310.0,Sales invoice
+2026-10-25,SI-10113,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,1017.9,Sales invoice
+2026-10-25,SI-10113,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,1017.9,Sales invoice
+2026-10-10,SI-10114,Sales,1100,Trade Receivables,Hooghly Grill House,41128.5,0.0,Sales invoice
+2026-10-10,SI-10114,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,39170.0,Sales invoice
+2026-10-10,SI-10114,Sales,2100,Output CGST,Hooghly Grill House,0.0,979.25,Sales invoice
+2026-10-10,SI-10114,Sales,2101,Output SGST,Hooghly Grill House,0.0,979.25,Sales invoice
+2026-10-08,SI-10115,Sales,1100,Trade Receivables,Park Lane Bistro,26218.5,0.0,Sales invoice
+2026-10-08,SI-10115,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,24970.0,Sales invoice
+2026-10-08,SI-10115,Sales,2100,Output CGST,Park Lane Bistro,0.0,624.25,Sales invoice
+2026-10-08,SI-10115,Sales,2101,Output SGST,Park Lane Bistro,0.0,624.25,Sales invoice
+2026-10-04,SI-10116,Sales,1100,Trade Receivables,New Town Eats,13924.0,0.0,Sales invoice
+2026-10-04,SI-10116,Sales,4000,Sales - Foodservice,New Town Eats,0.0,11800.0,Sales invoice
+2026-10-04,SI-10116,Sales,2100,Output CGST,New Town Eats,0.0,1062.0,Sales invoice
+2026-10-04,SI-10116,Sales,2101,Output SGST,New Town Eats,0.0,1062.0,Sales invoice
+2026-10-09,SI-10117,Sales,1100,Trade Receivables,Chai and Chaat Hub,14815.5,0.0,Sales invoice
+2026-10-09,SI-10117,Sales,4000,Sales - Foodservice,Chai and Chaat Hub,0.0,14110.0,Sales invoice
+2026-10-09,SI-10117,Sales,2100,Output CGST,Chai and Chaat Hub,0.0,352.75,Sales invoice
+2026-10-09,SI-10117,Sales,2101,Output SGST,Chai and Chaat Hub,0.0,352.75,Sales invoice
+2026-10-16,SI-10118,Sales,1100,Trade Receivables,Spice Story,38734.5,0.0,Sales invoice
+2026-10-16,SI-10118,Sales,4000,Sales - Foodservice,Spice Story,0.0,36890.0,Sales invoice
+2026-10-16,SI-10118,Sales,2100,Output CGST,Spice Story,0.0,922.25,Sales invoice
+2026-10-16,SI-10118,Sales,2101,Output SGST,Spice Story,0.0,922.25,Sales invoice
+2026-10-08,SI-10119,Sales,1100,Trade Receivables,New Town Eats,52909.5,0.0,Sales invoice
+2026-10-08,SI-10119,Sales,4000,Sales - Foodservice,New Town Eats,0.0,50390.0,Sales invoice
+2026-10-08,SI-10119,Sales,2100,Output CGST,New Town Eats,0.0,1259.75,Sales invoice
+2026-10-08,SI-10119,Sales,2101,Output SGST,New Town Eats,0.0,1259.75,Sales invoice
+2026-10-30,SI-10120,Sales,1100,Trade Receivables,Chai and Chaat Hub,12169.5,0.0,Sales invoice
+2026-10-30,SI-10120,Sales,4000,Sales - Foodservice,Chai and Chaat Hub,0.0,11590.0,Sales invoice
+2026-10-30,SI-10120,Sales,2100,Output CGST,Chai and Chaat Hub,0.0,289.75,Sales invoice
+2026-10-30,SI-10120,Sales,2101,Output SGST,Chai and Chaat Hub,0.0,289.75,Sales invoice
+2026-10-03,SI-10121,Sales,1100,Trade Receivables,Fish Fry Factory,25441.5,0.0,Sales invoice
+2026-10-03,SI-10121,Sales,4000,Sales - Foodservice,Fish Fry Factory,0.0,24230.0,Sales invoice
+2026-10-03,SI-10121,Sales,2100,Output CGST,Fish Fry Factory,0.0,605.75,Sales invoice
+2026-10-03,SI-10121,Sales,2101,Output SGST,Fish Fry Factory,0.0,605.75,Sales invoice
+2026-10-25,SI-10122,Sales,1100,Trade Receivables,Green Leaf Kitchen,26145.0,0.0,Sales invoice
+2026-10-25,SI-10122,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,24900.0,Sales invoice
+2026-10-25,SI-10122,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,622.5,Sales invoice
+2026-10-25,SI-10122,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,622.5,Sales invoice
+2026-10-17,SI-10123,Sales,1100,Trade Receivables,Rasoi Corner,57928.5,0.0,Sales invoice
+2026-10-17,SI-10123,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,55170.0,Sales invoice
+2026-10-17,SI-10123,Sales,2100,Output CGST,Rasoi Corner,0.0,1379.25,Sales invoice
+2026-10-17,SI-10123,Sales,2101,Output SGST,Rasoi Corner,0.0,1379.25,Sales invoice
+2026-10-24,SI-10124,Sales,1100,Trade Receivables,Green Leaf Kitchen,34172.8,0.0,Sales invoice
+2026-10-24,SI-10124,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,28960.0,Sales invoice
+2026-10-24,SI-10124,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,2606.4,Sales invoice
+2026-10-24,SI-10124,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,2606.4,Sales invoice
+2026-10-06,SI-10125,Sales,1100,Trade Receivables,Hooghly Grill House,22951.0,0.0,Sales invoice
+2026-10-06,SI-10125,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,19450.0,Sales invoice
+2026-10-06,SI-10125,Sales,2100,Output CGST,Hooghly Grill House,0.0,1750.5,Sales invoice
+2026-10-06,SI-10125,Sales,2101,Output SGST,Hooghly Grill House,0.0,1750.5,Sales invoice
+2026-10-23,SI-10126,Sales,1100,Trade Receivables,Spice Story,51376.5,0.0,Sales invoice
+2026-10-23,SI-10126,Sales,4000,Sales - Foodservice,Spice Story,0.0,48930.0,Sales invoice
+2026-10-23,SI-10126,Sales,2100,Output CGST,Spice Story,0.0,1223.25,Sales invoice
+2026-10-23,SI-10126,Sales,2101,Output SGST,Spice Story,0.0,1223.25,Sales invoice
+2026-10-14,SI-10127,Sales,1100,Trade Receivables,New Town Eats,32851.2,0.0,Sales invoice
+2026-10-14,SI-10127,Sales,4000,Sales - Foodservice,New Town Eats,0.0,27840.0,Sales invoice
+2026-10-14,SI-10127,Sales,2100,Output CGST,New Town Eats,0.0,2505.6,Sales invoice
+2026-10-14,SI-10127,Sales,2101,Output SGST,New Town Eats,0.0,2505.6,Sales invoice
+2026-10-05,SI-10128,Sales,1100,Trade Receivables,The Tiffin Room,44268.0,0.0,Sales invoice
+2026-10-05,SI-10128,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,42160.0,Sales invoice
+2026-10-05,SI-10128,Sales,2100,Output CGST,The Tiffin Room,0.0,1054.0,Sales invoice
+2026-10-05,SI-10128,Sales,2101,Output SGST,The Tiffin Room,0.0,1054.0,Sales invoice
+2026-10-05,SI-10129,Sales,1100,Trade Receivables,Biryani Bari,54022.5,0.0,Sales invoice
+2026-10-05,SI-10129,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,51450.0,Sales invoice
+2026-10-05,SI-10129,Sales,2100,Output CGST,Biryani Bari,0.0,1286.25,Sales invoice
+2026-10-05,SI-10129,Sales,2101,Output SGST,Biryani Bari,0.0,1286.25,Sales invoice
+2026-10-11,SI-10130,Sales,1100,Trade Receivables,Salt Lake Diner,36709.8,0.0,Sales invoice
+2026-10-11,SI-10130,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,31110.0,Sales invoice
+2026-10-11,SI-10130,Sales,2100,Output CGST,Salt Lake Diner,0.0,2799.9,Sales invoice
+2026-10-11,SI-10130,Sales,2101,Output SGST,Salt Lake Diner,0.0,2799.9,Sales invoice
+2026-10-05,SI-10131,Sales,1100,Trade Receivables,Rasoi Corner,21189.0,0.0,Sales invoice
+2026-10-05,SI-10131,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,20180.0,Sales invoice
+2026-10-05,SI-10131,Sales,2100,Output CGST,Rasoi Corner,0.0,504.5,Sales invoice
+2026-10-05,SI-10131,Sales,2101,Output SGST,Rasoi Corner,0.0,504.5,Sales invoice
+2026-10-05,SI-10132,Sales,1100,Trade Receivables,Rasoi Corner,23026.5,0.0,Sales invoice
+2026-10-05,SI-10132,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,21930.0,Sales invoice
+2026-10-05,SI-10132,Sales,2100,Output CGST,Rasoi Corner,0.0,548.25,Sales invoice
+2026-10-05,SI-10132,Sales,2101,Output SGST,Rasoi Corner,0.0,548.25,Sales invoice
+2026-10-19,SI-10133,Sales,1100,Trade Receivables,The Tiffin Room,30208.5,0.0,Sales invoice
+2026-10-19,SI-10133,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,28770.0,Sales invoice
+2026-10-19,SI-10133,Sales,2100,Output CGST,The Tiffin Room,0.0,719.25,Sales invoice
+2026-10-19,SI-10133,Sales,2101,Output SGST,The Tiffin Room,0.0,719.25,Sales invoice
+2026-10-18,SI-10134,Sales,1100,Trade Receivables,Burger Lab Kolkata,30765.0,0.0,Sales invoice
+2026-10-18,SI-10134,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,29300.0,Sales invoice
+2026-10-18,SI-10134,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,732.5,Sales invoice
+2026-10-18,SI-10134,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,732.5,Sales invoice
+2026-10-04,SI-10135,Sales,1100,Trade Receivables,Green Leaf Kitchen,35406.0,0.0,Sales invoice
+2026-10-04,SI-10135,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,33720.0,Sales invoice
+2026-10-04,SI-10135,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,843.0,Sales invoice
+2026-10-04,SI-10135,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,843.0,Sales invoice
+2026-10-22,SI-10136,Sales,1100,Trade Receivables,New Town Eats,54316.5,0.0,Sales invoice
+2026-10-22,SI-10136,Sales,4000,Sales - Foodservice,New Town Eats,0.0,51730.0,Sales invoice
+2026-10-22,SI-10136,Sales,2100,Output CGST,New Town Eats,0.0,1293.25,Sales invoice
+2026-10-22,SI-10136,Sales,2101,Output SGST,New Town Eats,0.0,1293.25,Sales invoice
+2026-10-25,SI-10137,Sales,1100,Trade Receivables,Rasoi Corner,31573.5,0.0,Sales invoice
+2026-10-25,SI-10137,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,30070.0,Sales invoice
+2026-10-25,SI-10137,Sales,2100,Output CGST,Rasoi Corner,0.0,751.75,Sales invoice
+2026-10-25,SI-10137,Sales,2101,Output SGST,Rasoi Corner,0.0,751.75,Sales invoice
+2026-10-21,SI-10138,Sales,1100,Trade Receivables,Momo Street Co,30229.5,0.0,Sales invoice
+2026-10-21,SI-10138,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,28790.0,Sales invoice
+2026-10-21,SI-10138,Sales,2100,Output CGST,Momo Street Co,0.0,719.75,Sales invoice
+2026-10-21,SI-10138,Sales,2101,Output SGST,Momo Street Co,0.0,719.75,Sales invoice
+2026-10-06,SI-10139,Sales,1100,Trade Receivables,Bowl Theory Cafe,46714.5,0.0,Sales invoice
+2026-10-06,SI-10139,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,44490.0,Sales invoice
+2026-10-06,SI-10139,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,1112.25,Sales invoice
+2026-10-06,SI-10139,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,1112.25,Sales invoice
+2026-10-05,SI-10140,Sales,1100,Trade Receivables,Momo Street Co,41800.5,0.0,Sales invoice
+2026-10-05,SI-10140,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,39810.0,Sales invoice
+2026-10-05,SI-10140,Sales,2100,Output CGST,Momo Street Co,0.0,995.25,Sales invoice
+2026-10-05,SI-10140,Sales,2101,Output SGST,Momo Street Co,0.0,995.25,Sales invoice
+2026-10-27,SI-10141,Sales,1100,Trade Receivables,Fish Fry Factory,61678.6,0.0,Sales invoice
+2026-10-27,SI-10141,Sales,4000,Sales - Foodservice,Fish Fry Factory,0.0,52270.0,Sales invoice
+2026-10-27,SI-10141,Sales,2100,Output CGST,Fish Fry Factory,0.0,4704.3,Sales invoice
+2026-10-27,SI-10141,Sales,2101,Output SGST,Fish Fry Factory,0.0,4704.3,Sales invoice
+2026-10-16,SI-10142,Sales,1100,Trade Receivables,Momo Street Co,49749.0,0.0,Sales invoice
+2026-10-16,SI-10142,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,47380.0,Sales invoice
+2026-10-16,SI-10142,Sales,2100,Output CGST,Momo Street Co,0.0,1184.5,Sales invoice
+2026-10-16,SI-10142,Sales,2101,Output SGST,Momo Street Co,0.0,1184.5,Sales invoice
+2026-10-21,SI-10143,Sales,1100,Trade Receivables,Kathi Junction,59829.0,0.0,Sales invoice
+2026-10-21,SI-10143,Sales,4000,Sales - Foodservice,Kathi Junction,0.0,56980.0,Sales invoice
+2026-10-21,SI-10143,Sales,2100,Output CGST,Kathi Junction,0.0,1424.5,Sales invoice
+2026-10-21,SI-10143,Sales,2101,Output SGST,Kathi Junction,0.0,1424.5,Sales invoice
+2026-10-11,SI-10144,Sales,1100,Trade Receivables,Bowl Theory Cafe,51576.0,0.0,Sales invoice
+2026-10-11,SI-10144,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,49120.0,Sales invoice
+2026-10-11,SI-10144,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,1228.0,Sales invoice
+2026-10-11,SI-10144,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,1228.0,Sales invoice
+2026-10-17,SI-10145,Sales,1100,Trade Receivables,Salt Lake Diner,28570.5,0.0,Sales invoice
+2026-10-17,SI-10145,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,27210.0,Sales invoice
+2026-10-17,SI-10145,Sales,2100,Output CGST,Salt Lake Diner,0.0,680.25,Sales invoice
+2026-10-17,SI-10145,Sales,2101,Output SGST,Salt Lake Diner,0.0,680.25,Sales invoice
+2026-10-18,SI-10146,Sales,1100,Trade Receivables,Burger Lab Kolkata,50379.0,0.0,Sales invoice
+2026-10-18,SI-10146,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,47980.0,Sales invoice
+2026-10-18,SI-10146,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,1199.5,Sales invoice
+2026-10-18,SI-10146,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,1199.5,Sales invoice
+2026-10-04,SI-10147,Sales,1100,Trade Receivables,Park Lane Bistro,20380.5,0.0,Sales invoice
+2026-10-04,SI-10147,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,19410.0,Sales invoice
+2026-10-04,SI-10147,Sales,2100,Output CGST,Park Lane Bistro,0.0,485.25,Sales invoice
+2026-10-04,SI-10147,Sales,2101,Output SGST,Park Lane Bistro,0.0,485.25,Sales invoice
+2026-10-15,SI-10148,Sales,1100,Trade Receivables,Hooghly Grill House,17724.0,0.0,Sales invoice
+2026-10-15,SI-10148,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,16880.0,Sales invoice
+2026-10-15,SI-10148,Sales,2100,Output CGST,Hooghly Grill House,0.0,422.0,Sales invoice
+2026-10-15,SI-10148,Sales,2101,Output SGST,Hooghly Grill House,0.0,422.0,Sales invoice
+2026-10-10,SI-10149,Sales,1100,Trade Receivables,Kathi Junction,47271.0,0.0,Sales invoice
+2026-10-10,SI-10149,Sales,4000,Sales - Foodservice,Kathi Junction,0.0,45020.0,Sales invoice
+2026-10-10,SI-10149,Sales,2100,Output CGST,Kathi Junction,0.0,1125.5,Sales invoice
+2026-10-10,SI-10149,Sales,2101,Output SGST,Kathi Junction,0.0,1125.5,Sales invoice
+2026-10-22,SI-10150,Sales,1100,Trade Receivables,Chai and Chaat Hub,14301.0,0.0,Sales invoice
+2026-10-22,SI-10150,Sales,4000,Sales - Foodservice,Chai and Chaat Hub,0.0,13620.0,Sales invoice
+2026-10-22,SI-10150,Sales,2100,Output CGST,Chai and Chaat Hub,0.0,340.5,Sales invoice
+2026-10-22,SI-10150,Sales,2101,Output SGST,Chai and Chaat Hub,0.0,340.5,Sales invoice
+2026-10-09,SI-10151,Sales,1100,Trade Receivables,Biryani Bari,38440.5,0.0,Sales invoice
+2026-10-09,SI-10151,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,36610.0,Sales invoice
+2026-10-09,SI-10151,Sales,2100,Output CGST,Biryani Bari,0.0,915.25,Sales invoice
+2026-10-09,SI-10151,Sales,2101,Output SGST,Biryani Bari,0.0,915.25,Sales invoice
+2026-10-17,SI-10152,Sales,1100,Trade Receivables,Hooghly Grill House,65301.2,0.0,Sales invoice
+2026-10-17,SI-10152,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,55340.0,Sales invoice
+2026-10-17,SI-10152,Sales,2100,Output CGST,Hooghly Grill House,0.0,4980.6,Sales invoice
+2026-10-17,SI-10152,Sales,2101,Output SGST,Hooghly Grill House,0.0,4980.6,Sales invoice
+2026-10-22,SI-10153,Sales,1100,Trade Receivables,Green Leaf Kitchen,27373.5,0.0,Sales invoice
+2026-10-22,SI-10153,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,26070.0,Sales invoice
+2026-10-22,SI-10153,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,651.75,Sales invoice
+2026-10-22,SI-10153,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,651.75,Sales invoice
+2026-10-20,SI-10154,Sales,1100,Trade Receivables,The Tiffin Room,56626.5,0.0,Sales invoice
+2026-10-20,SI-10154,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,53930.0,Sales invoice
+2026-10-20,SI-10154,Sales,2100,Output CGST,The Tiffin Room,0.0,1348.25,Sales invoice
+2026-10-20,SI-10154,Sales,2101,Output SGST,The Tiffin Room,0.0,1348.25,Sales invoice
+2026-10-27,SI-10155,Sales,1100,Trade Receivables,Salt Lake Diner,35154.0,0.0,Sales invoice
+2026-10-27,SI-10155,Sales,4000,Sales - Foodservice,Salt Lake Diner,0.0,33480.0,Sales invoice
+2026-10-27,SI-10155,Sales,2100,Output CGST,Salt Lake Diner,0.0,837.0,Sales invoice
+2026-10-27,SI-10155,Sales,2101,Output SGST,Salt Lake Diner,0.0,837.0,Sales invoice
+2026-10-01,SI-10156,Sales,1100,Trade Receivables,The Tiffin Room,25016.0,0.0,Sales invoice
+2026-10-01,SI-10156,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,21200.0,Sales invoice
+2026-10-01,SI-10156,Sales,2100,Output CGST,The Tiffin Room,0.0,1908.0,Sales invoice
+2026-10-01,SI-10156,Sales,2101,Output SGST,The Tiffin Room,0.0,1908.0,Sales invoice
+2026-10-25,SI-10157,Sales,1100,Trade Receivables,The Tiffin Room,23341.5,0.0,Sales invoice
+2026-10-25,SI-10157,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,22230.0,Sales invoice
+2026-10-25,SI-10157,Sales,2100,Output CGST,The Tiffin Room,0.0,555.75,Sales invoice
+2026-10-25,SI-10157,Sales,2101,Output SGST,The Tiffin Room,0.0,555.75,Sales invoice
+2026-10-27,SI-10158,Sales,1100,Trade Receivables,Burger Lab Kolkata,20317.5,0.0,Sales invoice
+2026-10-27,SI-10158,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,19350.0,Sales invoice
+2026-10-27,SI-10158,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,483.75,Sales invoice
+2026-10-27,SI-10158,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,483.75,Sales invoice
+2026-10-02,SI-10159,Sales,1100,Trade Receivables,New Town Eats,11928.0,0.0,Sales invoice
+2026-10-02,SI-10159,Sales,4000,Sales - Foodservice,New Town Eats,0.0,11360.0,Sales invoice
+2026-10-02,SI-10159,Sales,2100,Output CGST,New Town Eats,0.0,284.0,Sales invoice
+2026-10-02,SI-10159,Sales,2101,Output SGST,New Town Eats,0.0,284.0,Sales invoice
+2026-10-24,SI-10160,Sales,1100,Trade Receivables,Green Leaf Kitchen,45643.5,0.0,Sales invoice
+2026-10-24,SI-10160,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,43470.0,Sales invoice
+2026-10-24,SI-10160,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,1086.75,Sales invoice
+2026-10-24,SI-10160,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,1086.75,Sales invoice
+2026-10-25,SI-10161,Sales,1100,Trade Receivables,New Town Eats,34755.0,0.0,Sales invoice
+2026-10-25,SI-10161,Sales,4000,Sales - Foodservice,New Town Eats,0.0,33100.0,Sales invoice
+2026-10-25,SI-10161,Sales,2100,Output CGST,New Town Eats,0.0,827.5,Sales invoice
+2026-10-25,SI-10161,Sales,2101,Output SGST,New Town Eats,0.0,827.5,Sales invoice
+2026-10-03,SI-10162,Sales,1100,Trade Receivables,New Town Eats,36928.5,0.0,Sales invoice
+2026-10-03,SI-10162,Sales,4000,Sales - Foodservice,New Town Eats,0.0,35170.0,Sales invoice
+2026-10-03,SI-10162,Sales,2100,Output CGST,New Town Eats,0.0,879.25,Sales invoice
+2026-10-03,SI-10162,Sales,2101,Output SGST,New Town Eats,0.0,879.25,Sales invoice
+2026-10-11,SI-10163,Sales,1100,Trade Receivables,The Tiffin Room,26943.0,0.0,Sales invoice
+2026-10-11,SI-10163,Sales,4000,Sales - Foodservice,The Tiffin Room,0.0,25660.0,Sales invoice
+2026-10-11,SI-10163,Sales,2100,Output CGST,The Tiffin Room,0.0,641.5,Sales invoice
+2026-10-11,SI-10163,Sales,2101,Output SGST,The Tiffin Room,0.0,641.5,Sales invoice
+2026-10-06,SI-10164,Sales,1100,Trade Receivables,Kathi Junction,62422.0,0.0,Sales invoice
+2026-10-06,SI-10164,Sales,4000,Sales - Foodservice,Kathi Junction,0.0,52900.0,Sales invoice
+2026-10-06,SI-10164,Sales,2100,Output CGST,Kathi Junction,0.0,4761.0,Sales invoice
+2026-10-06,SI-10164,Sales,2101,Output SGST,Kathi Junction,0.0,4761.0,Sales invoice
+2026-10-06,SI-10165,Sales,1100,Trade Receivables,Fish Fry Factory,60133.5,0.0,Sales invoice
+2026-10-06,SI-10165,Sales,4000,Sales - Foodservice,Fish Fry Factory,0.0,57270.0,Sales invoice
+2026-10-06,SI-10165,Sales,2100,Output CGST,Fish Fry Factory,0.0,1431.75,Sales invoice
+2026-10-06,SI-10165,Sales,2101,Output SGST,Fish Fry Factory,0.0,1431.75,Sales invoice
+2026-10-28,SI-10166,Sales,1100,Trade Receivables,Rasoi Corner,29305.5,0.0,Sales invoice
+2026-10-28,SI-10166,Sales,4000,Sales - Foodservice,Rasoi Corner,0.0,27910.0,Sales invoice
+2026-10-28,SI-10166,Sales,2100,Output CGST,Rasoi Corner,0.0,697.75,Sales invoice
+2026-10-28,SI-10166,Sales,2101,Output SGST,Rasoi Corner,0.0,697.75,Sales invoice
+2026-10-04,SI-10167,Sales,1100,Trade Receivables,Spice Story,20128.5,0.0,Sales invoice
+2026-10-04,SI-10167,Sales,4000,Sales - Foodservice,Spice Story,0.0,19170.0,Sales invoice
+2026-10-04,SI-10167,Sales,2100,Output CGST,Spice Story,0.0,479.25,Sales invoice
+2026-10-04,SI-10167,Sales,2101,Output SGST,Spice Story,0.0,479.25,Sales invoice
+2026-10-15,SI-10168,Sales,1100,Trade Receivables,Hooghly Grill House,36141.0,0.0,Sales invoice
+2026-10-15,SI-10168,Sales,4000,Sales - Foodservice,Hooghly Grill House,0.0,34420.0,Sales invoice
+2026-10-15,SI-10168,Sales,2100,Output CGST,Hooghly Grill House,0.0,860.5,Sales invoice
+2026-10-15,SI-10168,Sales,2101,Output SGST,Hooghly Grill House,0.0,860.5,Sales invoice
+2026-10-17,SI-10169,Sales,1100,Trade Receivables,Park Lane Bistro,51628.5,0.0,Sales invoice
+2026-10-17,SI-10169,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,49170.0,Sales invoice
+2026-10-17,SI-10169,Sales,2100,Output CGST,Park Lane Bistro,0.0,1229.25,Sales invoice
+2026-10-17,SI-10169,Sales,2101,Output SGST,Park Lane Bistro,0.0,1229.25,Sales invoice
+2026-10-09,SI-10170,Sales,1100,Trade Receivables,Fish Fry Factory,39423.8,0.0,Sales invoice
+2026-10-09,SI-10170,Sales,4000,Sales - Foodservice,Fish Fry Factory,0.0,33410.0,Sales invoice
+2026-10-09,SI-10170,Sales,2100,Output CGST,Fish Fry Factory,0.0,3006.9,Sales invoice
+2026-10-09,SI-10170,Sales,2101,Output SGST,Fish Fry Factory,0.0,3006.9,Sales invoice
+2026-10-18,SI-10171,Sales,1100,Trade Receivables,Green Leaf Kitchen,29429.2,0.0,Sales invoice
+2026-10-18,SI-10171,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,24940.0,Sales invoice
+2026-10-18,SI-10171,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,2244.6,Sales invoice
+2026-10-18,SI-10171,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,2244.6,Sales invoice
+2026-10-21,SI-10172,Sales,1100,Trade Receivables,Biryani Bari,48048.0,0.0,Sales invoice
+2026-10-21,SI-10172,Sales,4000,Sales - Foodservice,Biryani Bari,0.0,45760.0,Sales invoice
+2026-10-21,SI-10172,Sales,2100,Output CGST,Biryani Bari,0.0,1144.0,Sales invoice
+2026-10-21,SI-10172,Sales,2101,Output SGST,Biryani Bari,0.0,1144.0,Sales invoice
+2026-10-07,SI-10173,Sales,1100,Trade Receivables,Park Lane Bistro,46882.5,0.0,Sales invoice
+2026-10-07,SI-10173,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,44650.0,Sales invoice
+2026-10-07,SI-10173,Sales,2100,Output CGST,Park Lane Bistro,0.0,1116.25,Sales invoice
+2026-10-07,SI-10173,Sales,2101,Output SGST,Park Lane Bistro,0.0,1116.25,Sales invoice
+2026-10-05,SI-10174,Sales,1100,Trade Receivables,Burger Lab Kolkata,51933.0,0.0,Sales invoice
+2026-10-05,SI-10174,Sales,4000,Sales - Foodservice,Burger Lab Kolkata,0.0,49460.0,Sales invoice
+2026-10-05,SI-10174,Sales,2100,Output CGST,Burger Lab Kolkata,0.0,1236.5,Sales invoice
+2026-10-05,SI-10174,Sales,2101,Output SGST,Burger Lab Kolkata,0.0,1236.5,Sales invoice
+2026-10-26,SI-10175,Sales,1100,Trade Receivables,Green Leaf Kitchen,52185.0,0.0,Sales invoice
+2026-10-26,SI-10175,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,49700.0,Sales invoice
+2026-10-26,SI-10175,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,1242.5,Sales invoice
+2026-10-26,SI-10175,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,1242.5,Sales invoice
+2026-10-28,SI-10176,Sales,1100,Trade Receivables,Bowl Theory Cafe,24748.5,0.0,Sales invoice
+2026-10-28,SI-10176,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,23570.0,Sales invoice
+2026-10-28,SI-10176,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,589.25,Sales invoice
+2026-10-28,SI-10176,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,589.25,Sales invoice
+2026-10-27,SI-10177,Sales,1100,Trade Receivables,Park Lane Bistro,60984.0,0.0,Sales invoice
+2026-10-27,SI-10177,Sales,4000,Sales - Foodservice,Park Lane Bistro,0.0,58080.0,Sales invoice
+2026-10-27,SI-10177,Sales,2100,Output CGST,Park Lane Bistro,0.0,1452.0,Sales invoice
+2026-10-27,SI-10177,Sales,2101,Output SGST,Park Lane Bistro,0.0,1452.0,Sales invoice
+2026-10-23,SI-10178,Sales,1100,Trade Receivables,Momo Street Co,17587.5,0.0,Sales invoice
+2026-10-23,SI-10178,Sales,4000,Sales - Foodservice,Momo Street Co,0.0,16750.0,Sales invoice
+2026-10-23,SI-10178,Sales,2100,Output CGST,Momo Street Co,0.0,418.75,Sales invoice
+2026-10-23,SI-10178,Sales,2101,Output SGST,Momo Street Co,0.0,418.75,Sales invoice
+2026-10-23,SI-10179,Sales,1100,Trade Receivables,Bowl Theory Cafe,45528.0,0.0,Sales invoice
+2026-10-23,SI-10179,Sales,4000,Sales - Foodservice,Bowl Theory Cafe,0.0,43360.0,Sales invoice
+2026-10-23,SI-10179,Sales,2100,Output CGST,Bowl Theory Cafe,0.0,1084.0,Sales invoice
+2026-10-23,SI-10179,Sales,2101,Output SGST,Bowl Theory Cafe,0.0,1084.0,Sales invoice
+2026-10-14,SI-10180,Sales,1100,Trade Receivables,Green Leaf Kitchen,58212.0,0.0,Sales invoice
+2026-10-14,SI-10180,Sales,4000,Sales - Foodservice,Green Leaf Kitchen,0.0,55440.0,Sales invoice
+2026-10-14,SI-10180,Sales,2100,Output CGST,Green Leaf Kitchen,0.0,1386.0,Sales invoice
+2026-10-14,SI-10180,Sales,2101,Output SGST,Green Leaf Kitchen,0.0,1386.0,Sales invoice
+2026-10-31,PB-001,Purchase,5000,Purchases,Bengal Agro Supplies,50060.0,0.0,BEN/2627/6260
+2026-10-31,PB-001,Purchase,1300,Input CGST,Bengal Agro Supplies,1251.5,0.0,BEN/2627/6260
+2026-10-31,PB-001,Purchase,1301,Input SGST,Bengal Agro Supplies,1251.5,0.0,BEN/2627/6260
+2026-10-31,PB-001,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,52563.0,BEN/2627/6260
+2026-10-12,PB-002,Purchase,5000,Purchases,Eastern Dairy Co,66560.0,0.0,EAS/2627/8651
+2026-10-12,PB-002,Purchase,1300,Input CGST,Eastern Dairy Co,1664.0,0.0,EAS/2627/8651
+2026-10-12,PB-002,Purchase,1301,Input SGST,Eastern Dairy Co,1664.0,0.0,EAS/2627/8651
+2026-10-12,PB-002,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,69888.0,EAS/2627/8651
+2026-10-14,PB-003,Purchase,5000,Purchases,Ganga Oils and Fats,110010.0,0.0,GAN/2627/2492
+2026-10-14,PB-003,Purchase,1300,Input CGST,Ganga Oils and Fats,2750.25,0.0,GAN/2627/2492
+2026-10-14,PB-003,Purchase,1301,Input SGST,Ganga Oils and Fats,2750.25,0.0,GAN/2627/2492
+2026-10-14,PB-003,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,115510.5,GAN/2627/2492
+2026-10-23,PB-004,Purchase,5000,Purchases,Bengal Agro Supplies,67080.0,0.0,BEN/2627/1593
+2026-10-23,PB-004,Purchase,1300,Input CGST,Bengal Agro Supplies,1677.0,0.0,BEN/2627/1593
+2026-10-23,PB-004,Purchase,1301,Input SGST,Bengal Agro Supplies,1677.0,0.0,BEN/2627/1593
+2026-10-23,PB-004,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,70434.0,BEN/2627/1593
+2026-10-04,PB-005,Purchase,5000,Purchases,Odisha Spice Traders,78600.0,0.0,ODI/2627/8214
+2026-10-04,PB-005,Purchase,1302,Input IGST,Odisha Spice Traders,3930.0,0.0,ODI/2627/8214
+2026-10-04,PB-005,Purchase,2000,Trade Payables,Odisha Spice Traders,0.0,82530.0,ODI/2627/8214
+2026-10-23,PB-006,Purchase,5000,Purchases,FreshFarm Vegetables,52880.0,0.0,FRE/2627/1285
+2026-10-23,PB-006,Purchase,1300,Input CGST,FreshFarm Vegetables,1322.0,0.0,FRE/2627/1285
+2026-10-23,PB-006,Purchase,1301,Input SGST,FreshFarm Vegetables,1322.0,0.0,FRE/2627/1285
+2026-10-23,PB-006,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,55524.0,FRE/2627/1285
+2026-10-06,PB-007,Purchase,5000,Purchases,Kolkata Packaging Works,106910.0,0.0,KOL/2627/1926
+2026-10-06,PB-007,Purchase,1300,Input CGST,Kolkata Packaging Works,9621.9,0.0,KOL/2627/1926
+2026-10-06,PB-007,Purchase,1301,Input SGST,Kolkata Packaging Works,9621.9,0.0,KOL/2627/1926
+2026-10-06,PB-007,Purchase,2000,Trade Payables,Kolkata Packaging Works,0.0,126153.8,KOL/2627/1926
+2026-10-14,PB-008,Purchase,5000,Purchases,CoolChain Logistics,39940.0,0.0,COO/2627/9627
+2026-10-14,PB-008,Purchase,1300,Input CGST,CoolChain Logistics,3594.6,0.0,COO/2627/9627
+2026-10-14,PB-008,Purchase,1301,Input SGST,CoolChain Logistics,3594.6,0.0,COO/2627/9627
+2026-10-14,PB-008,Purchase,2000,Trade Payables,CoolChain Logistics,0.0,47129.2,COO/2627/9627
+2026-10-06,PB-009,Purchase,5000,Purchases,Kolkata Packaging Works,42470.0,0.0,KOL/2627/6068
+2026-10-06,PB-009,Purchase,1300,Input CGST,Kolkata Packaging Works,3822.3,0.0,KOL/2627/6068
+2026-10-06,PB-009,Purchase,1301,Input SGST,Kolkata Packaging Works,3822.3,0.0,KOL/2627/6068
+2026-10-06,PB-009,Purchase,2000,Trade Payables,Kolkata Packaging Works,0.0,50114.6,KOL/2627/6068
+2026-10-07,PB-010,Purchase,5000,Purchases,Odisha Spice Traders,35850.0,0.0,ODI/2627/9919
+2026-10-07,PB-010,Purchase,1302,Input IGST,Odisha Spice Traders,1792.5,0.0,ODI/2627/9919
+2026-10-07,PB-010,Purchase,2000,Trade Payables,Odisha Spice Traders,0.0,37642.5,ODI/2627/9919
+2026-10-14,PB-011,Purchase,5000,Purchases,CoolChain Logistics,65940.0,0.0,COO/2627/47110
+2026-10-14,PB-011,Purchase,1300,Input CGST,CoolChain Logistics,5934.6,0.0,COO/2627/47110
+2026-10-14,PB-011,Purchase,1301,Input SGST,CoolChain Logistics,5934.6,0.0,COO/2627/47110
+2026-10-14,PB-011,Purchase,2000,Trade Payables,CoolChain Logistics,0.0,77809.2,COO/2627/47110
+2026-10-23,PB-012,Purchase,5000,Purchases,Kolkata Packaging Works,116840.0,0.0,KOL/2627/74411
+2026-10-23,PB-012,Purchase,1300,Input CGST,Kolkata Packaging Works,10515.6,0.0,KOL/2627/74411
+2026-10-23,PB-012,Purchase,1301,Input SGST,Kolkata Packaging Works,10515.6,0.0,KOL/2627/74411
+2026-10-23,PB-012,Purchase,2000,Trade Payables,Kolkata Packaging Works,0.0,137871.2,KOL/2627/74411
+2026-10-24,PB-013,Purchase,5000,Purchases,Metro Cleaning Supplies,113510.0,0.0,MET/2627/67212
+2026-10-24,PB-013,Purchase,1300,Input CGST,Metro Cleaning Supplies,10215.9,0.0,MET/2627/67212
+2026-10-24,PB-013,Purchase,1301,Input SGST,Metro Cleaning Supplies,10215.9,0.0,MET/2627/67212
+2026-10-24,PB-013,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,133941.8,MET/2627/67212
+2026-10-20,PB-014,Purchase,5000,Purchases,Metro Cleaning Supplies,29180.0,0.0,MET/2627/31613
+2026-10-20,PB-014,Purchase,1300,Input CGST,Metro Cleaning Supplies,2626.2,0.0,MET/2627/31613
+2026-10-20,PB-014,Purchase,1301,Input SGST,Metro Cleaning Supplies,2626.2,0.0,MET/2627/31613
+2026-10-20,PB-014,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,34432.4,MET/2627/31613
+2026-10-24,PB-015,Purchase,5000,Purchases,Kolkata Packaging Works,31590.0,0.0,KOL/2627/18014
+2026-10-24,PB-015,Purchase,1300,Input CGST,Kolkata Packaging Works,2843.1,0.0,KOL/2627/18014
+2026-10-24,PB-015,Purchase,1301,Input SGST,Kolkata Packaging Works,2843.1,0.0,KOL/2627/18014
+2026-10-24,PB-015,Purchase,2000,Trade Payables,Kolkata Packaging Works,0.0,37276.2,KOL/2627/18014
+2026-10-12,PB-016,Purchase,5000,Purchases,Ganga Oils and Fats,31510.0,0.0,GAN/2627/30815
+2026-10-12,PB-016,Purchase,1300,Input CGST,Ganga Oils and Fats,787.75,0.0,GAN/2627/30815
+2026-10-12,PB-016,Purchase,1301,Input SGST,Ganga Oils and Fats,787.75,0.0,GAN/2627/30815
+2026-10-12,PB-016,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,33085.5,GAN/2627/30815
+2026-10-21,PB-017,Purchase,5000,Purchases,CoolChain Logistics,38930.0,0.0,COO/2627/53816
+2026-10-21,PB-017,Purchase,1300,Input CGST,CoolChain Logistics,3503.7,0.0,COO/2627/53816
+2026-10-21,PB-017,Purchase,1301,Input SGST,CoolChain Logistics,3503.7,0.0,COO/2627/53816
+2026-10-21,PB-017,Purchase,2000,Trade Payables,CoolChain Logistics,0.0,45937.4,COO/2627/53816
+2026-10-01,PB-018,Purchase,5000,Purchases,Ganga Oils and Fats,84820.0,0.0,GAN/2627/74917
+2026-10-01,PB-018,Purchase,1300,Input CGST,Ganga Oils and Fats,2120.5,0.0,GAN/2627/74917
+2026-10-01,PB-018,Purchase,1301,Input SGST,Ganga Oils and Fats,2120.5,0.0,GAN/2627/74917
+2026-10-01,PB-018,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,89061.0,GAN/2627/74917
+2026-10-26,PB-019,Purchase,5000,Purchases,FreshFarm Vegetables,48710.0,0.0,FRE/2627/47318
+2026-10-26,PB-019,Purchase,1300,Input CGST,FreshFarm Vegetables,1217.75,0.0,FRE/2627/47318
+2026-10-26,PB-019,Purchase,1301,Input SGST,FreshFarm Vegetables,1217.75,0.0,FRE/2627/47318
+2026-10-26,PB-019,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,51145.5,FRE/2627/47318
+2026-10-13,PB-020,Purchase,5000,Purchases,Bengal Agro Supplies,67660.0,0.0,BEN/2627/57119
+2026-10-13,PB-020,Purchase,1300,Input CGST,Bengal Agro Supplies,1691.5,0.0,BEN/2627/57119
+2026-10-13,PB-020,Purchase,1301,Input SGST,Bengal Agro Supplies,1691.5,0.0,BEN/2627/57119
+2026-10-13,PB-020,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,71043.0,BEN/2627/57119
+2026-10-29,PB-021,Purchase,5000,Purchases,FreshFarm Vegetables,104050.0,0.0,FRE/2627/59920
+2026-10-29,PB-021,Purchase,1300,Input CGST,FreshFarm Vegetables,2601.25,0.0,FRE/2627/59920
+2026-10-29,PB-021,Purchase,1301,Input SGST,FreshFarm Vegetables,2601.25,0.0,FRE/2627/59920
+2026-10-29,PB-021,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,109252.5,FRE/2627/59920
+2026-10-05,PB-022,Purchase,5000,Purchases,Eastern Dairy Co,99330.0,0.0,EAS/2627/67321
+2026-10-05,PB-022,Purchase,1300,Input CGST,Eastern Dairy Co,2483.25,0.0,EAS/2627/67321
+2026-10-05,PB-022,Purchase,1301,Input SGST,Eastern Dairy Co,2483.25,0.0,EAS/2627/67321
+2026-10-05,PB-022,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,104296.5,EAS/2627/67321
+2026-10-08,PB-023,Purchase,5000,Purchases,Odisha Spice Traders,65600.0,0.0,ODI/2627/72322
+2026-10-08,PB-023,Purchase,1302,Input IGST,Odisha Spice Traders,3280.0,0.0,ODI/2627/72322
+2026-10-08,PB-023,Purchase,2000,Trade Payables,Odisha Spice Traders,0.0,68880.0,ODI/2627/72322
+2026-10-21,PB-024,Purchase,5000,Purchases,Bengal Agro Supplies,113070.0,0.0,BEN/2627/78623
+2026-10-21,PB-024,Purchase,1300,Input CGST,Bengal Agro Supplies,2826.75,0.0,BEN/2627/78623
+2026-10-21,PB-024,Purchase,1301,Input SGST,Bengal Agro Supplies,2826.75,0.0,BEN/2627/78623
+2026-10-21,PB-024,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,118723.5,BEN/2627/78623
+2026-10-18,PB-025,Purchase,5000,Purchases,Odisha Spice Traders,95490.0,0.0,ODI/2627/79824
+2026-10-18,PB-025,Purchase,1302,Input IGST,Odisha Spice Traders,4774.5,0.0,ODI/2627/79824
+2026-10-18,PB-025,Purchase,2000,Trade Payables,Odisha Spice Traders,0.0,100264.5,ODI/2627/79824
+2026-10-03,PB-026,Purchase,5000,Purchases,Metro Cleaning Supplies,66860.0,0.0,MET/2627/65925
+2026-10-03,PB-026,Purchase,1300,Input CGST,Metro Cleaning Supplies,6017.4,0.0,MET/2627/65925
+2026-10-03,PB-026,Purchase,1301,Input SGST,Metro Cleaning Supplies,6017.4,0.0,MET/2627/65925
+2026-10-03,PB-026,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,78894.8,MET/2627/65925
+2026-10-27,PB-027,Purchase,5000,Purchases,Eastern Dairy Co,101360.0,0.0,EAS/2627/40326
+2026-10-27,PB-027,Purchase,1300,Input CGST,Eastern Dairy Co,2534.0,0.0,EAS/2627/40326
+2026-10-27,PB-027,Purchase,1301,Input SGST,Eastern Dairy Co,2534.0,0.0,EAS/2627/40326
+2026-10-27,PB-027,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,106428.0,EAS/2627/40326
+2026-10-02,PB-028,Purchase,5000,Purchases,Eastern Dairy Co,79020.0,0.0,EAS/2627/17127
+2026-10-02,PB-028,Purchase,1300,Input CGST,Eastern Dairy Co,1975.5,0.0,EAS/2627/17127
+2026-10-02,PB-028,Purchase,1301,Input SGST,Eastern Dairy Co,1975.5,0.0,EAS/2627/17127
+2026-10-02,PB-028,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,82971.0,EAS/2627/17127
+2026-10-17,PB-029,Purchase,5000,Purchases,Metro Cleaning Supplies,76440.0,0.0,MET/2627/49528
+2026-10-17,PB-029,Purchase,1300,Input CGST,Metro Cleaning Supplies,6879.6,0.0,MET/2627/49528
+2026-10-17,PB-029,Purchase,1301,Input SGST,Metro Cleaning Supplies,6879.6,0.0,MET/2627/49528
+2026-10-17,PB-029,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,90199.2,MET/2627/49528
+2026-10-26,PB-030,Purchase,5000,Purchases,Metro Cleaning Supplies,81330.0,0.0,MET/2627/65329
+2026-10-26,PB-030,Purchase,1300,Input CGST,Metro Cleaning Supplies,7319.7,0.0,MET/2627/65329
+2026-10-26,PB-030,Purchase,1301,Input SGST,Metro Cleaning Supplies,7319.7,0.0,MET/2627/65329
+2026-10-26,PB-030,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,95969.4,MET/2627/65329
+2026-10-01,PB-031,Purchase,5000,Purchases,Ganga Oils and Fats,109820.0,0.0,GAN/2627/23730
+2026-10-01,PB-031,Purchase,1300,Input CGST,Ganga Oils and Fats,2745.5,0.0,GAN/2627/23730
+2026-10-01,PB-031,Purchase,1301,Input SGST,Ganga Oils and Fats,2745.5,0.0,GAN/2627/23730
+2026-10-01,PB-031,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,115311.0,GAN/2627/23730
+2026-10-01,PB-032,Purchase,5000,Purchases,Eastern Dairy Co,59180.0,0.0,EAS/2627/27231
+2026-10-01,PB-032,Purchase,1300,Input CGST,Eastern Dairy Co,1479.5,0.0,EAS/2627/27231
+2026-10-01,PB-032,Purchase,1301,Input SGST,Eastern Dairy Co,1479.5,0.0,EAS/2627/27231
+2026-10-01,PB-032,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,62139.0,EAS/2627/27231
+2026-10-18,PB-033,Purchase,5000,Purchases,FreshFarm Vegetables,21820.0,0.0,FRE/2627/14732
+2026-10-18,PB-033,Purchase,1300,Input CGST,FreshFarm Vegetables,545.5,0.0,FRE/2627/14732
+2026-10-18,PB-033,Purchase,1301,Input SGST,FreshFarm Vegetables,545.5,0.0,FRE/2627/14732
+2026-10-18,PB-033,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,22911.0,FRE/2627/14732
+2026-10-24,PB-034,Purchase,5000,Purchases,Eastern Dairy Co,95260.0,0.0,EAS/2627/63333
+2026-10-24,PB-034,Purchase,1300,Input CGST,Eastern Dairy Co,2381.5,0.0,EAS/2627/63333
+2026-10-24,PB-034,Purchase,1301,Input SGST,Eastern Dairy Co,2381.5,0.0,EAS/2627/63333
+2026-10-24,PB-034,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,100023.0,EAS/2627/63333
+2026-10-04,PB-035,Purchase,5000,Purchases,Odisha Spice Traders,91720.0,0.0,ODI/2627/41434
+2026-10-04,PB-035,Purchase,1302,Input IGST,Odisha Spice Traders,4586.0,0.0,ODI/2627/41434
+2026-10-04,PB-035,Purchase,2000,Trade Payables,Odisha Spice Traders,0.0,96306.0,ODI/2627/41434
+2026-10-31,PB-036,Purchase,5000,Purchases,Metro Cleaning Supplies,44200.0,0.0,MET/2627/83435
+2026-10-31,PB-036,Purchase,1300,Input CGST,Metro Cleaning Supplies,3978.0,0.0,MET/2627/83435
+2026-10-31,PB-036,Purchase,1301,Input SGST,Metro Cleaning Supplies,3978.0,0.0,MET/2627/83435
+2026-10-31,PB-036,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,52156.0,MET/2627/83435
+2026-10-29,PB-037,Purchase,5000,Purchases,Metro Cleaning Supplies,89050.0,0.0,MET/2627/50936
+2026-10-29,PB-037,Purchase,1300,Input CGST,Metro Cleaning Supplies,8014.5,0.0,MET/2627/50936
+2026-10-29,PB-037,Purchase,1301,Input SGST,Metro Cleaning Supplies,8014.5,0.0,MET/2627/50936
+2026-10-29,PB-037,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,105079.0,MET/2627/50936
+2026-10-08,PB-038,Purchase,5000,Purchases,Odisha Spice Traders,61890.0,0.0,ODI/2627/60037
+2026-10-08,PB-038,Purchase,1302,Input IGST,Odisha Spice Traders,3094.5,0.0,ODI/2627/60037
+2026-10-08,PB-038,Purchase,2000,Trade Payables,Odisha Spice Traders,0.0,64984.5,ODI/2627/60037
+2026-10-08,PB-039,Purchase,5000,Purchases,Ganga Oils and Fats,63850.0,0.0,GAN/2627/88738
+2026-10-08,PB-039,Purchase,1300,Input CGST,Ganga Oils and Fats,1596.25,0.0,GAN/2627/88738
+2026-10-08,PB-039,Purchase,1301,Input SGST,Ganga Oils and Fats,1596.25,0.0,GAN/2627/88738
+2026-10-08,PB-039,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,67042.5,GAN/2627/88738
+2026-10-04,PB-040,Purchase,5000,Purchases,Metro Cleaning Supplies,79060.0,0.0,MET/2627/59439
+2026-10-04,PB-040,Purchase,1300,Input CGST,Metro Cleaning Supplies,7115.4,0.0,MET/2627/59439
+2026-10-04,PB-040,Purchase,1301,Input SGST,Metro Cleaning Supplies,7115.4,0.0,MET/2627/59439
+2026-10-04,PB-040,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,93290.8,MET/2627/59439
+2026-10-17,PB-041,Purchase,5000,Purchases,Bengal Agro Supplies,69900.0,0.0,BEN/2627/32340
+2026-10-17,PB-041,Purchase,1300,Input CGST,Bengal Agro Supplies,1747.5,0.0,BEN/2627/32340
+2026-10-17,PB-041,Purchase,1301,Input SGST,Bengal Agro Supplies,1747.5,0.0,BEN/2627/32340
+2026-10-17,PB-041,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,73395.0,BEN/2627/32340
+2026-10-13,PB-042,Purchase,5000,Purchases,Bengal Agro Supplies,72950.0,0.0,BEN/2627/90341
+2026-10-13,PB-042,Purchase,1300,Input CGST,Bengal Agro Supplies,1823.75,0.0,BEN/2627/90341
+2026-10-13,PB-042,Purchase,1301,Input SGST,Bengal Agro Supplies,1823.75,0.0,BEN/2627/90341
+2026-10-13,PB-042,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,76597.5,BEN/2627/90341
+2026-10-05,PB-043,Purchase,5000,Purchases,FreshFarm Vegetables,44100.0,0.0,FRE/2627/63342
+2026-10-05,PB-043,Purchase,1300,Input CGST,FreshFarm Vegetables,1102.5,0.0,FRE/2627/63342
+2026-10-05,PB-043,Purchase,1301,Input SGST,FreshFarm Vegetables,1102.5,0.0,FRE/2627/63342
+2026-10-05,PB-043,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,46305.0,FRE/2627/63342
+2026-10-11,PB-044,Purchase,5000,Purchases,FreshFarm Vegetables,96700.0,0.0,FRE/2627/98443
+2026-10-11,PB-044,Purchase,1300,Input CGST,FreshFarm Vegetables,2417.5,0.0,FRE/2627/98443
+2026-10-11,PB-044,Purchase,1301,Input SGST,FreshFarm Vegetables,2417.5,0.0,FRE/2627/98443
+2026-10-11,PB-044,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,101535.0,FRE/2627/98443
+2026-10-24,PB-045,Purchase,5000,Purchases,Bengal Agro Supplies,55350.0,0.0,BEN/2627/99044
+2026-10-24,PB-045,Purchase,1300,Input CGST,Bengal Agro Supplies,1383.75,0.0,BEN/2627/99044
+2026-10-24,PB-045,Purchase,1301,Input SGST,Bengal Agro Supplies,1383.75,0.0,BEN/2627/99044
+2026-10-24,PB-045,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,58117.5,BEN/2627/99044
+2026-10-17,PB-046,Purchase,5000,Purchases,Ganga Oils and Fats,115320.0,0.0,GAN/2627/22545
+2026-10-17,PB-046,Purchase,1300,Input CGST,Ganga Oils and Fats,2883.0,0.0,GAN/2627/22545
+2026-10-17,PB-046,Purchase,1301,Input SGST,Ganga Oils and Fats,2883.0,0.0,GAN/2627/22545
+2026-10-17,PB-046,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,121086.0,GAN/2627/22545
+2026-10-19,PB-047,Purchase,5000,Purchases,Odisha Spice Traders,100580.0,0.0,ODI/2627/70046
+2026-10-19,PB-047,Purchase,1302,Input IGST,Odisha Spice Traders,5029.0,0.0,ODI/2627/70046
+2026-10-19,PB-047,Purchase,2000,Trade Payables,Odisha Spice Traders,0.0,105609.0,ODI/2627/70046
+2026-10-03,PB-048,Purchase,5000,Purchases,Ganga Oils and Fats,65730.0,0.0,GAN/2627/92747
+2026-10-03,PB-048,Purchase,1300,Input CGST,Ganga Oils and Fats,1643.25,0.0,GAN/2627/92747
+2026-10-03,PB-048,Purchase,1301,Input SGST,Ganga Oils and Fats,1643.25,0.0,GAN/2627/92747
+2026-10-03,PB-048,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,69016.5,GAN/2627/92747
+2026-10-04,PB-049,Purchase,5000,Purchases,Eastern Dairy Co,100520.0,0.0,EAS/2627/52548
+2026-10-04,PB-049,Purchase,1300,Input CGST,Eastern Dairy Co,2513.0,0.0,EAS/2627/52548
+2026-10-04,PB-049,Purchase,1301,Input SGST,Eastern Dairy Co,2513.0,0.0,EAS/2627/52548
+2026-10-04,PB-049,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,105546.0,EAS/2627/52548
+2026-10-13,PB-050,Purchase,5000,Purchases,Bengal Agro Supplies,44430.0,0.0,BEN/2627/15249
+2026-10-13,PB-050,Purchase,1300,Input CGST,Bengal Agro Supplies,1110.75,0.0,BEN/2627/15249
+2026-10-13,PB-050,Purchase,1301,Input SGST,Bengal Agro Supplies,1110.75,0.0,BEN/2627/15249
+2026-10-13,PB-050,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,46651.5,BEN/2627/15249
+2026-10-09,PB-051,Purchase,5000,Purchases,Ganga Oils and Fats,72470.0,0.0,GAN/2627/48350
+2026-10-09,PB-051,Purchase,1300,Input CGST,Ganga Oils and Fats,1811.75,0.0,GAN/2627/48350
+2026-10-09,PB-051,Purchase,1301,Input SGST,Ganga Oils and Fats,1811.75,0.0,GAN/2627/48350
+2026-10-09,PB-051,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,76093.5,GAN/2627/48350
+2026-10-03,PB-052,Purchase,5000,Purchases,FreshFarm Vegetables,36760.0,0.0,FRE/2627/13751
+2026-10-03,PB-052,Purchase,1300,Input CGST,FreshFarm Vegetables,919.0,0.0,FRE/2627/13751
+2026-10-03,PB-052,Purchase,1301,Input SGST,FreshFarm Vegetables,919.0,0.0,FRE/2627/13751
+2026-10-03,PB-052,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,38598.0,FRE/2627/13751
+2026-10-07,PB-053,Purchase,5000,Purchases,Eastern Dairy Co,109940.0,0.0,EAS/2627/66252
+2026-10-07,PB-053,Purchase,1300,Input CGST,Eastern Dairy Co,2748.5,0.0,EAS/2627/66252
+2026-10-07,PB-053,Purchase,1301,Input SGST,Eastern Dairy Co,2748.5,0.0,EAS/2627/66252
+2026-10-07,PB-053,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,115437.0,EAS/2627/66252
+2026-10-22,PB-054,Purchase,5000,Purchases,Bengal Agro Supplies,55570.0,0.0,BEN/2627/81053
+2026-10-22,PB-054,Purchase,1300,Input CGST,Bengal Agro Supplies,1389.25,0.0,BEN/2627/81053
+2026-10-22,PB-054,Purchase,1301,Input SGST,Bengal Agro Supplies,1389.25,0.0,BEN/2627/81053
+2026-10-22,PB-054,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,58348.5,BEN/2627/81053
+2026-10-15,PB-055,Purchase,5000,Purchases,Bengal Agro Supplies,115700.0,0.0,BEN/2627/97954
+2026-10-15,PB-055,Purchase,1300,Input CGST,Bengal Agro Supplies,2892.5,0.0,BEN/2627/97954
+2026-10-15,PB-055,Purchase,1301,Input SGST,Bengal Agro Supplies,2892.5,0.0,BEN/2627/97954
+2026-10-15,PB-055,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,121485.0,BEN/2627/97954
+2026-10-31,PB-056,Purchase,5000,Purchases,Kolkata Packaging Works,85040.0,0.0,KOL/2627/59355
+2026-10-31,PB-056,Purchase,1300,Input CGST,Kolkata Packaging Works,7653.6,0.0,KOL/2627/59355
+2026-10-31,PB-056,Purchase,1301,Input SGST,Kolkata Packaging Works,7653.6,0.0,KOL/2627/59355
+2026-10-31,PB-056,Purchase,2000,Trade Payables,Kolkata Packaging Works,0.0,100347.2,KOL/2627/59355
+2026-10-02,PB-057,Purchase,5000,Purchases,FreshFarm Vegetables,29110.0,0.0,FRE/2627/76756
+2026-10-02,PB-057,Purchase,1300,Input CGST,FreshFarm Vegetables,727.75,0.0,FRE/2627/76756
+2026-10-02,PB-057,Purchase,1301,Input SGST,FreshFarm Vegetables,727.75,0.0,FRE/2627/76756
+2026-10-02,PB-057,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,30565.5,FRE/2627/76756
+2026-10-03,PB-058,Purchase,5000,Purchases,FreshFarm Vegetables,40460.0,0.0,FRE/2627/39357
+2026-10-03,PB-058,Purchase,1300,Input CGST,FreshFarm Vegetables,1011.5,0.0,FRE/2627/39357
+2026-10-03,PB-058,Purchase,1301,Input SGST,FreshFarm Vegetables,1011.5,0.0,FRE/2627/39357
+2026-10-03,PB-058,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,42483.0,FRE/2627/39357
+2026-10-20,PB-059,Purchase,5000,Purchases,Bengal Agro Supplies,67140.0,0.0,BEN/2627/36558
+2026-10-20,PB-059,Purchase,1300,Input CGST,Bengal Agro Supplies,1678.5,0.0,BEN/2627/36558
+2026-10-20,PB-059,Purchase,1301,Input SGST,Bengal Agro Supplies,1678.5,0.0,BEN/2627/36558
+2026-10-20,PB-059,Purchase,2000,Trade Payables,Bengal Agro Supplies,0.0,70497.0,BEN/2627/36558
+2026-10-03,PB-060,Purchase,5000,Purchases,Ganga Oils and Fats,74750.0,0.0,GAN/2627/62959
+2026-10-03,PB-060,Purchase,1300,Input CGST,Ganga Oils and Fats,1868.75,0.0,GAN/2627/62959
+2026-10-03,PB-060,Purchase,1301,Input SGST,Ganga Oils and Fats,1868.75,0.0,GAN/2627/62959
+2026-10-03,PB-060,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,78487.5,GAN/2627/62959
+2026-10-19,PB-061,Purchase,5000,Purchases,Kolkata Packaging Works,69530.0,0.0,KOL/2627/15460
+2026-10-19,PB-061,Purchase,1300,Input CGST,Kolkata Packaging Works,6257.7,0.0,KOL/2627/15460
+2026-10-19,PB-061,Purchase,1301,Input SGST,Kolkata Packaging Works,6257.7,0.0,KOL/2627/15460
+2026-10-19,PB-061,Purchase,2000,Trade Payables,Kolkata Packaging Works,0.0,82045.4,KOL/2627/15460
+2026-10-18,PB-062,Purchase,5000,Purchases,Odisha Spice Traders,42830.0,0.0,ODI/2627/50261
+2026-10-18,PB-062,Purchase,1302,Input IGST,Odisha Spice Traders,2141.5,0.0,ODI/2627/50261
+2026-10-18,PB-062,Purchase,2000,Trade Payables,Odisha Spice Traders,0.0,44971.5,ODI/2627/50261
+2026-10-15,PB-063,Purchase,5000,Purchases,Eastern Dairy Co,44230.0,0.0,EAS/2627/11562
+2026-10-15,PB-063,Purchase,1300,Input CGST,Eastern Dairy Co,1105.75,0.0,EAS/2627/11562
+2026-10-15,PB-063,Purchase,1301,Input SGST,Eastern Dairy Co,1105.75,0.0,EAS/2627/11562
+2026-10-15,PB-063,Purchase,2000,Trade Payables,Eastern Dairy Co,0.0,46441.5,EAS/2627/11562
+2026-10-14,PB-064,Purchase,5000,Purchases,CoolChain Logistics,75590.0,0.0,COO/2627/55163
+2026-10-14,PB-064,Purchase,1300,Input CGST,CoolChain Logistics,6803.1,0.0,COO/2627/55163
+2026-10-14,PB-064,Purchase,1301,Input SGST,CoolChain Logistics,6803.1,0.0,COO/2627/55163
+2026-10-14,PB-064,Purchase,2000,Trade Payables,CoolChain Logistics,0.0,89196.2,COO/2627/55163
+2026-10-22,PB-065,Purchase,5000,Purchases,Ganga Oils and Fats,37160.0,0.0,GAN/2627/26864
+2026-10-22,PB-065,Purchase,1300,Input CGST,Ganga Oils and Fats,929.0,0.0,GAN/2627/26864
+2026-10-22,PB-065,Purchase,1301,Input SGST,Ganga Oils and Fats,929.0,0.0,GAN/2627/26864
+2026-10-22,PB-065,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,39018.0,GAN/2627/26864
+2026-10-18,PB-066,Purchase,5000,Purchases,Kolkata Packaging Works,70480.0,0.0,KOL/2627/44565
+2026-10-18,PB-066,Purchase,1300,Input CGST,Kolkata Packaging Works,6343.2,0.0,KOL/2627/44565
+2026-10-18,PB-066,Purchase,1301,Input SGST,Kolkata Packaging Works,6343.2,0.0,KOL/2627/44565
+2026-10-18,PB-066,Purchase,2000,Trade Payables,Kolkata Packaging Works,0.0,83166.4,KOL/2627/44565
+2026-10-13,PB-067,Purchase,5000,Purchases,FreshFarm Vegetables,118360.0,0.0,FRE/2627/77166
+2026-10-13,PB-067,Purchase,1300,Input CGST,FreshFarm Vegetables,2959.0,0.0,FRE/2627/77166
+2026-10-13,PB-067,Purchase,1301,Input SGST,FreshFarm Vegetables,2959.0,0.0,FRE/2627/77166
+2026-10-13,PB-067,Purchase,2000,Trade Payables,FreshFarm Vegetables,0.0,124278.0,FRE/2627/77166
+2026-10-06,PB-068,Purchase,5000,Purchases,Metro Cleaning Supplies,29240.0,0.0,MET/2627/45267
+2026-10-06,PB-068,Purchase,1300,Input CGST,Metro Cleaning Supplies,2631.6,0.0,MET/2627/45267
+2026-10-06,PB-068,Purchase,1301,Input SGST,Metro Cleaning Supplies,2631.6,0.0,MET/2627/45267
+2026-10-06,PB-068,Purchase,2000,Trade Payables,Metro Cleaning Supplies,0.0,34503.2,MET/2627/45267
+2026-10-03,PB-069,Purchase,5000,Purchases,Ganga Oils and Fats,118100.0,0.0,GAN/2627/68068
+2026-10-03,PB-069,Purchase,1300,Input CGST,Ganga Oils and Fats,2952.5,0.0,GAN/2627/68068
+2026-10-03,PB-069,Purchase,1301,Input SGST,Ganga Oils and Fats,2952.5,0.0,GAN/2627/68068
+2026-10-03,PB-069,Purchase,2000,Trade Payables,Ganga Oils and Fats,0.0,124005.0,GAN/2627/68068
+2026-10-28,PB-070,Purchase,5000,Purchases,Kolkata Packaging Works,102280.0,0.0,KOL/2627/58569
+2026-10-28,PB-070,Purchase,1300,Input CGST,Kolkata Packaging Works,9205.2,0.0,KOL/2627/58569
+2026-10-28,PB-070,Purchase,1301,Input SGST,Kolkata Packaging Works,9205.2,0.0,KOL/2627/58569
+2026-10-28,PB-070,Purchase,2000,Trade Payables,Kolkata Packaging Works,0.0,120690.4,KOL/2627/58569
+2026-10-02,RCPT-0001,Receipt,1010,Bank - Current Account,Park Lane Bistro,108700.0,0.0,Against SI-09005
+2026-10-02,RCPT-0001,Receipt,1100,Trade Receivables,Park Lane Bistro,0.0,108700.0,Against SI-09005
+2026-10-01,RCPT-0002,Receipt,1010,Bank - Current Account,Hooghly Grill House,132200.0,0.0,Against SI-09006
+2026-10-01,RCPT-0002,Receipt,1100,Trade Receivables,Hooghly Grill House,0.0,132200.0,Against SI-09006
+2026-10-04,RCPT-0003,Receipt,1010,Bank - Current Account,Hooghly Grill House,132800.0,0.0,Against SI-09007
+2026-10-04,RCPT-0003,Receipt,1100,Trade Receivables,Hooghly Grill House,0.0,132800.0,Against SI-09007
+2026-10-01,RCPT-0004,Receipt,1010,Bank - Current Account,Kathi Junction,143200.0,0.0,Against SI-09002
+2026-10-01,RCPT-0004,Receipt,1100,Trade Receivables,Kathi Junction,0.0,143200.0,Against SI-09002
+2026-10-03,RCPT-0005,Receipt,1010,Bank - Current Account,Chai and Chaat Hub,80800.0,0.0,Against SI-09015
+2026-10-03,RCPT-0005,Receipt,1100,Trade Receivables,Chai and Chaat Hub,0.0,80800.0,Against SI-09015
+2026-10-03,RCPT-0006,Receipt,1010,Bank - Current Account,Burger Lab Kolkata,126000.0,0.0,Against SI-09018
+2026-10-03,RCPT-0006,Receipt,1100,Trade Receivables,Burger Lab Kolkata,0.0,126000.0,Against SI-09018
+2026-10-03,RCPT-0007,Receipt,1010,Bank - Current Account,Park Lane Bistro,106800.0,0.0,Against SI-09004
+2026-10-03,RCPT-0007,Receipt,1100,Trade Receivables,Park Lane Bistro,0.0,106800.0,Against SI-09004
+2026-10-03,RCPT-0008,Receipt,1010,Bank - Current Account,Chai and Chaat Hub,116500.0,0.0,Against SI-09014
+2026-10-03,RCPT-0008,Receipt,1100,Trade Receivables,Chai and Chaat Hub,0.0,116500.0,Against SI-09014
+2026-10-05,RCPT-0009,Receipt,1010,Bank - Current Account,Green Leaf Kitchen,75100.0,0.0,Against SI-09016
+2026-10-05,RCPT-0009,Receipt,1100,Trade Receivables,Green Leaf Kitchen,0.0,75100.0,Against SI-09016
+2026-10-02,RCPT-0010,Receipt,1010,Bank - Current Account,New Town Eats,99800.0,0.0,Against SI-09022
+2026-10-02,RCPT-0010,Receipt,1100,Trade Receivables,New Town Eats,0.0,99800.0,Against SI-09022
+2026-10-02,RCPT-0011,Receipt,1010,Bank - Current Account,Biryani Bari,41400.0,0.0,Against SI-09010
+2026-10-02,RCPT-0011,Receipt,1100,Trade Receivables,Biryani Bari,0.0,41400.0,Against SI-09010
+2026-10-02,RCPT-0012,Receipt,1010,Bank - Current Account,The Tiffin Room,121500.0,0.0,Against SI-09011
+2026-10-02,RCPT-0012,Receipt,1100,Trade Receivables,The Tiffin Room,0.0,121500.0,Against SI-09011
+2026-10-02,RCPT-0013,Receipt,1010,Bank - Current Account,Spice Story,87800.0,0.0,Against SI-09024
+2026-10-02,RCPT-0013,Receipt,1100,Trade Receivables,Spice Story,0.0,87800.0,Against SI-09024
+2026-10-04,RCPT-0014,Receipt,1010,Bank - Current Account,Bowl Theory Cafe,100300.0,0.0,Against SI-09001
+2026-10-04,RCPT-0014,Receipt,1100,Trade Receivables,Bowl Theory Cafe,0.0,100300.0,Against SI-09001
+2026-10-03,RCPT-0015,Receipt,1010,Bank - Current Account,Burger Lab Kolkata,43000.0,0.0,Against SI-09019
+2026-10-03,RCPT-0015,Receipt,1100,Trade Receivables,Burger Lab Kolkata,0.0,43000.0,Against SI-09019
+2026-10-16,RCPT-0016,Receipt,1010,Bank - Current Account,Salt Lake Diner,40300.0,0.0,Against SI-09008
+2026-10-16,RCPT-0016,Receipt,1100,Trade Receivables,Salt Lake Diner,0.0,40300.0,Against SI-09008
+2026-10-07,RCPT-0017,Receipt,1010,Bank - Current Account,The Tiffin Room,87700.0,0.0,Against SI-09012
+2026-10-07,RCPT-0017,Receipt,1100,Trade Receivables,The Tiffin Room,0.0,87700.0,Against SI-09012
+2026-10-23,RCPT-0018,Receipt,1010,Bank - Current Account,Kathi Junction,146100.0,0.0,Against SI-09003
+2026-10-23,RCPT-0018,Receipt,1100,Trade Receivables,Kathi Junction,0.0,146100.0,Against SI-09003
+2026-10-03,RCPT-0019,Receipt,1010,Bank - Current Account,New Town Eats,91100.0,0.0,Against SI-09023
+2026-10-03,RCPT-0019,Receipt,1100,Trade Receivables,New Town Eats,0.0,91100.0,Against SI-09023
+2026-10-31,RCPT-0020,Receipt,1010,Bank - Current Account,Salt Lake Diner,24213.0,0.0,Against SI-10070
+2026-10-31,RCPT-0020,Receipt,1100,Trade Receivables,Salt Lake Diner,0.0,24213.0,Against SI-10070
+2026-10-16,RCPT-0021,Receipt,1010,Bank - Current Account,Green Leaf Kitchen,38314.6,0.0,Against SI-10087
+2026-10-16,RCPT-0021,Receipt,1100,Trade Receivables,Green Leaf Kitchen,0.0,38314.6,Against SI-10087
+2026-10-22,RCPT-0022,Receipt,1010,Bank - Current Account,The Tiffin Room,25016.0,0.0,Against SI-10156
+2026-10-22,RCPT-0022,Receipt,1100,Trade Receivables,The Tiffin Room,0.0,25016.0,Against SI-10156
+2026-10-23,RCPT-0023,Receipt,1010,Bank - Current Account,New Town Eats,11928.0,0.0,Against SI-10159
+2026-10-23,RCPT-0023,Receipt,1100,Trade Receivables,New Town Eats,0.0,11928.0,Against SI-10159
+2026-10-31,RCPT-0024,Receipt,1010,Bank - Current Account,Salt Lake Diner,48310.5,0.0,Against SI-10097
+2026-10-31,RCPT-0024,Receipt,1100,Trade Receivables,Salt Lake Diner,0.0,48310.5,Against SI-10097
+2026-10-13,RCPT-0025,Receipt,1010,Bank - Current Account,Park Lane Bistro,26617.5,0.0,Against SI-10103
+2026-10-13,RCPT-0025,Receipt,1100,Trade Receivables,Park Lane Bistro,0.0,26617.5,Against SI-10103
+2026-10-31,RCPT-0026,Receipt,1010,Bank - Current Account,New Town Eats,36928.5,0.0,Against SI-10162
+2026-10-31,RCPT-0026,Receipt,1100,Trade Receivables,New Town Eats,0.0,36928.5,Against SI-10162
+2026-10-31,RCPT-0027,Receipt,1010,Bank - Current Account,Hooghly Grill House,30859.5,0.0,Against SI-10015
+2026-10-31,RCPT-0027,Receipt,1100,Trade Receivables,Hooghly Grill House,0.0,30859.5,Against SI-10015
+2026-10-25,RCPT-0028,Receipt,1010,Bank - Current Account,Chai and Chaat Hub,38745.0,0.0,Against SI-10052
+2026-10-25,RCPT-0028,Receipt,1100,Trade Receivables,Chai and Chaat Hub,0.0,38745.0,Against SI-10052
+2026-10-25,RCPT-0029,Receipt,1010,Bank - Current Account,Park Lane Bistro,14857.5,0.0,Against SI-10074
+2026-10-25,RCPT-0029,Receipt,1100,Trade Receivables,Park Lane Bistro,0.0,14857.5,Against SI-10074
+2026-10-25,RCPT-0030,Receipt,1010,Bank - Current Account,Park Lane Bistro,20380.5,0.0,Against SI-10147
+2026-10-25,RCPT-0030,Receipt,1100,Trade Receivables,Park Lane Bistro,0.0,20380.5,Against SI-10147
+2026-10-14,RCPT-0031,Receipt,1010,Bank - Current Account,Spice Story,20128.5,0.0,Against SI-10167
+2026-10-14,RCPT-0031,Receipt,1100,Trade Receivables,Spice Story,0.0,20128.5,Against SI-10167
+2026-10-26,RCPT-0032,Receipt,1010,Bank - Current Account,Chai and Chaat Hub,32077.5,0.0,Against SI-10033
+2026-10-26,RCPT-0032,Receipt,1100,Trade Receivables,Chai and Chaat Hub,0.0,32077.5,Against SI-10033
+2026-10-26,RCPT-0033,Receipt,1010,Bank - Current Account,Green Leaf Kitchen,51282.0,0.0,Against SI-10039
+2026-10-26,RCPT-0033,Receipt,1100,Trade Receivables,Green Leaf Kitchen,0.0,51282.0,Against SI-10039
+2026-10-20,RCPT-0034,Receipt,1010,Bank - Current Account,Hooghly Grill House,23520.0,0.0,Against SI-10081
+2026-10-20,RCPT-0034,Receipt,1100,Trade Receivables,Hooghly Grill House,0.0,23520.0,Against SI-10081
+2026-10-20,RCPT-0035,Receipt,1010,Bank - Current Account,Burger Lab Kolkata,62937.0,0.0,Against SI-10098
+2026-10-20,RCPT-0035,Receipt,1100,Trade Receivables,Burger Lab Kolkata,0.0,62937.0,Against SI-10098
+2026-10-15,RCPT-0036,Receipt,1010,Bank - Current Account,The Tiffin Room,44268.0,0.0,Against SI-10128
+2026-10-15,RCPT-0036,Receipt,1100,Trade Receivables,The Tiffin Room,0.0,44268.0,Against SI-10128
+2026-10-15,RCPT-0037,Receipt,1010,Bank - Current Account,Momo Street Co,41800.5,0.0,Against SI-10140
+2026-10-15,RCPT-0037,Receipt,1100,Trade Receivables,Momo Street Co,0.0,41800.5,Against SI-10140
+2026-10-15,RCPT-0038,Receipt,1010,Bank - Current Account,Burger Lab Kolkata,51933.0,0.0,Against SI-10174
+2026-10-15,RCPT-0038,Receipt,1100,Trade Receivables,Burger Lab Kolkata,0.0,51933.0,Against SI-10174
+2026-10-16,RCPT-0039,Receipt,1010,Bank - Current Account,Biryani Bari,38845.6,0.0,Against SI-10013
+2026-10-16,RCPT-0039,Receipt,1100,Trade Receivables,Biryani Bari,0.0,38845.6,Against SI-10013
+2026-10-21,RCPT-0040,Receipt,1010,Bank - Current Account,Green Leaf Kitchen,36057.0,0.0,Against SI-10057
+2026-10-21,RCPT-0040,Receipt,1100,Trade Receivables,Green Leaf Kitchen,0.0,36057.0,Against SI-10057
+2026-10-16,RCPT-0041,Receipt,1010,Bank - Current Account,Hooghly Grill House,22951.0,0.0,Against SI-10125
+2026-10-16,RCPT-0041,Receipt,1100,Trade Receivables,Hooghly Grill House,0.0,22951.0,Against SI-10125
+2026-10-16,RCPT-0042,Receipt,1010,Bank - Current Account,Kathi Junction,62422.0,0.0,Against SI-10164
+2026-10-16,RCPT-0042,Receipt,1100,Trade Receivables,Kathi Junction,0.0,62422.0,Against SI-10164
+2026-10-31,RCPT-0043,Receipt,1010,Bank - Current Account,The Tiffin Room,56332.5,0.0,Against SI-10038
+2026-10-31,RCPT-0043,Receipt,1100,Trade Receivables,The Tiffin Room,0.0,56332.5,Against SI-10038
+2026-10-23,RCPT-0044,Receipt,1010,Bank - Current Account,The Tiffin Room,60721.5,0.0,Against SI-10023
+2026-10-23,RCPT-0044,Receipt,1100,Trade Receivables,The Tiffin Room,0.0,60721.5,Against SI-10023
+2026-10-31,RCPT-0045,Receipt,1010,Bank - Current Account,Green Leaf Kitchen,16632.0,0.0,Against SI-10088
+2026-10-31,RCPT-0045,Receipt,1100,Trade Receivables,Green Leaf Kitchen,0.0,16632.0,Against SI-10088
+2026-10-31,RCPT-0046,Receipt,1010,Bank - Current Account,Park Lane Bistro,26218.5,0.0,Against SI-10115
+2026-10-31,RCPT-0046,Receipt,1100,Trade Receivables,Park Lane Bistro,0.0,26218.5,Against SI-10115
+2026-10-18,RCPT-0047,Receipt,1010,Bank - Current Account,New Town Eats,52909.5,0.0,Against SI-10119
+2026-10-18,RCPT-0047,Receipt,1100,Trade Receivables,New Town Eats,0.0,52909.5,Against SI-10119
+2026-10-19,RCPT-0048,Receipt,1010,Bank - Current Account,Burger Lab Kolkata,36319.5,0.0,Against SI-10008
+2026-10-19,RCPT-0048,Receipt,1100,Trade Receivables,Burger Lab Kolkata,0.0,36319.5,Against SI-10008
+2026-10-30,RCPT-0049,Receipt,1010,Bank - Current Account,Salt Lake Diner,40761.0,0.0,Against SI-10104
+2026-10-30,RCPT-0049,Receipt,1100,Trade Receivables,Salt Lake Diner,0.0,40761.0,Against SI-10104
+2026-10-31,RCPT-0050,Receipt,1010,Bank - Current Account,Kathi Junction,39039.0,0.0,Against SI-10062
+2026-10-31,RCPT-0050,Receipt,1100,Trade Receivables,Kathi Junction,0.0,39039.0,Against SI-10062
+2026-10-20,RCPT-0051,Receipt,1010,Bank - Current Account,Kathi Junction,47271.0,0.0,Against SI-10149
+2026-10-20,RCPT-0051,Receipt,1100,Trade Receivables,Kathi Junction,0.0,47271.0,Against SI-10149
+2026-10-31,RCPT-0052,Receipt,1010,Bank - Current Account,Park Lane Bistro,11833.5,0.0,Against SI-10059
+2026-10-31,RCPT-0052,Receipt,1100,Trade Receivables,Park Lane Bistro,0.0,11833.5,Against SI-10059
+2026-10-26,RCPT-0053,Receipt,1010,Bank - Current Account,Bowl Theory Cafe,51576.0,0.0,Against SI-10144
+2026-10-26,RCPT-0053,Receipt,1100,Trade Receivables,Bowl Theory Cafe,0.0,51576.0,Against SI-10144
+2026-10-31,RCPT-0054,Receipt,1010,Bank - Current Account,The Tiffin Room,26943.0,0.0,Against SI-10163
+2026-10-31,RCPT-0054,Receipt,1100,Trade Receivables,The Tiffin Room,0.0,26943.0,Against SI-10163
+2026-10-31,RCPT-0055,Receipt,1010,Bank - Current Account,Park Lane Bistro,35574.0,0.0,Against SI-10043
+2026-10-31,RCPT-0055,Receipt,1100,Trade Receivables,Park Lane Bistro,0.0,35574.0,Against SI-10043
+2026-10-31,RCPT-0056,Receipt,1010,Bank - Current Account,Bowl Theory Cafe,21241.5,0.0,Against SI-10061
+2026-10-31,RCPT-0056,Receipt,1100,Trade Receivables,Bowl Theory Cafe,0.0,21241.5,Against SI-10061
+2026-10-29,RCPT-0057,Receipt,1010,Bank - Current Account,Green Leaf Kitchen,58212.0,0.0,Against SI-10180
+2026-10-29,RCPT-0057,Receipt,1100,Trade Receivables,Green Leaf Kitchen,0.0,58212.0,Against SI-10180
+2026-10-31,RCPT-0058,Receipt,1010,Bank - Current Account,The Tiffin Room,52353.0,0.0,Against SI-10032
+2026-10-31,RCPT-0058,Receipt,1100,Trade Receivables,The Tiffin Room,0.0,52353.0,Against SI-10032
+2026-10-31,RCPT-0059,Receipt,1010,Bank - Current Account,Salt Lake Diner,61509.0,0.0,Against SI-10106
+2026-10-31,RCPT-0059,Receipt,1100,Trade Receivables,Salt Lake Diner,0.0,61509.0,Against SI-10106
+2026-10-31,RCPT-0060,Receipt,1010,Bank - Current Account,Burger Lab Kolkata,50379.0,0.0,Against SI-10146
+2026-10-31,RCPT-0060,Receipt,1100,Trade Receivables,Burger Lab Kolkata,0.0,50379.0,Against SI-10146
+2026-10-03,PAY-0001,Payment,2000,Trade Payables,Bengal Agro Supplies,139000.0,0.0,CHQ against OB-001
+2026-10-03,PAY-0001,Payment,1010,Bank - Current Account,Bengal Agro Supplies,0.0,139000.0,CHQ against OB-001
+2026-10-03,PAY-0002,Payment,2000,Trade Payables,Eastern Dairy Co,131800.0,0.0,NEFT against OB-002
+2026-10-03,PAY-0002,Payment,1010,Bank - Current Account,Eastern Dairy Co,0.0,131800.0,NEFT against OB-002
+2026-10-12,PAY-0003,Payment,2000,Trade Payables,Ganga Oils and Fats,140600.0,0.0,NEFT against OB-003
+2026-10-12,PAY-0003,Payment,1010,Bank - Current Account,Ganga Oils and Fats,0.0,140600.0,NEFT against OB-003
+2026-10-03,PAY-0004,Payment,2000,Trade Payables,Kolkata Packaging Works,174500.0,0.0,NEFT against OB-004
+2026-10-03,PAY-0004,Payment,1010,Bank - Current Account,Kolkata Packaging Works,0.0,174500.0,NEFT against OB-004
+2026-10-06,PAY-0005,Payment,2000,Trade Payables,FreshFarm Vegetables,160400.0,0.0,NEFT against OB-005
+2026-10-06,PAY-0005,Payment,1010,Bank - Current Account,FreshFarm Vegetables,0.0,160400.0,NEFT against OB-005
+2026-10-03,PAY-0006,Payment,2000,Trade Payables,Odisha Spice Traders,125800.0,0.0,NEFT against OB-006
+2026-10-03,PAY-0006,Payment,1010,Bank - Current Account,Odisha Spice Traders,0.0,125800.0,NEFT against OB-006
+2026-10-03,PAY-0007,Payment,2000,Trade Payables,CoolChain Logistics,183800.0,0.0,NEFT against OB-007
+2026-10-03,PAY-0007,Payment,1010,Bank - Current Account,CoolChain Logistics,0.0,183800.0,NEFT against OB-007
+2026-10-21,PAY-0008,Payment,2000,Trade Payables,Metro Cleaning Supplies,147700.0,0.0,NEFT against OB-008
+2026-10-21,PAY-0008,Payment,1010,Bank - Current Account,Metro Cleaning Supplies,0.0,147700.0,NEFT against OB-008
+2026-10-27,PAY-0009,Payment,2000,Trade Payables,Kolkata Packaging Works,126153.8,0.0,CHQ against KOL/2627/1926
+2026-10-27,PAY-0009,Payment,1010,Bank - Current Account,Kolkata Packaging Works,0.0,126153.8,CHQ against KOL/2627/1926
+2026-10-31,PAY-0010,Payment,2000,Trade Payables,Ganga Oils and Fats,89061.0,0.0,NEFT against GAN/2627/74917
+2026-10-31,PAY-0010,Payment,1010,Bank - Current Account,Ganga Oils and Fats,0.0,89061.0,NEFT against GAN/2627/74917
+2026-10-20,PAY-0011,Payment,2000,Trade Payables,Eastern Dairy Co,104296.5,0.0,CHQ against EAS/2627/67321
+2026-10-20,PAY-0011,Payment,1010,Bank - Current Account,Eastern Dairy Co,0.0,104296.5,CHQ against EAS/2627/67321
+2026-10-31,PAY-0012,Payment,2000,Trade Payables,Odisha Spice Traders,68880.0,0.0,NEFT against ODI/2627/72322
+2026-10-31,PAY-0012,Payment,1010,Bank - Current Account,Odisha Spice Traders,0.0,68880.0,NEFT against ODI/2627/72322
+2026-10-17,PAY-0013,Payment,2000,Trade Payables,Eastern Dairy Co,82971.0,0.0,NEFT against EAS/2627/17127
+2026-10-17,PAY-0013,Payment,1010,Bank - Current Account,Eastern Dairy Co,0.0,82971.0,NEFT against EAS/2627/17127
+2026-10-16,PAY-0014,Payment,2000,Trade Payables,Ganga Oils and Fats,115311.0,0.0,CHQ against GAN/2627/23730
+2026-10-16,PAY-0014,Payment,1010,Bank - Current Account,Ganga Oils and Fats,0.0,115311.0,CHQ against GAN/2627/23730
+2026-10-31,PAY-0015,Payment,2000,Trade Payables,Eastern Dairy Co,62139.0,0.0,CHQ against EAS/2627/27231
+2026-10-31,PAY-0015,Payment,1010,Bank - Current Account,Eastern Dairy Co,0.0,62139.0,CHQ against EAS/2627/27231
+2026-10-25,PAY-0016,Payment,2000,Trade Payables,Odisha Spice Traders,96306.0,0.0,NEFT against ODI/2627/41434
+2026-10-25,PAY-0016,Payment,1010,Bank - Current Account,Odisha Spice Traders,0.0,96306.0,NEFT against ODI/2627/41434
+2026-10-23,PAY-0017,Payment,2000,Trade Payables,Odisha Spice Traders,64984.5,0.0,NEFT against ODI/2627/60037
+2026-10-23,PAY-0017,Payment,1010,Bank - Current Account,Odisha Spice Traders,0.0,64984.5,NEFT against ODI/2627/60037
+2026-10-31,PAY-0018,Payment,2000,Trade Payables,Ganga Oils and Fats,67042.5,0.0,NEFT against GAN/2627/88738
+2026-10-31,PAY-0018,Payment,1010,Bank - Current Account,Ganga Oils and Fats,0.0,67042.5,NEFT against GAN/2627/88738
+2026-10-25,PAY-0019,Payment,2000,Trade Payables,Metro Cleaning Supplies,93290.8,0.0,NEFT against MET/2627/59439
+2026-10-25,PAY-0019,Payment,1010,Bank - Current Account,Metro Cleaning Supplies,0.0,93290.8,NEFT against MET/2627/59439
+2026-10-20,PAY-0020,Payment,2000,Trade Payables,FreshFarm Vegetables,46305.0,0.0,NEFT against FRE/2627/63342
+2026-10-20,PAY-0020,Payment,1010,Bank - Current Account,FreshFarm Vegetables,0.0,46305.0,NEFT against FRE/2627/63342
+2026-10-18,PAY-0021,Payment,2000,Trade Payables,Ganga Oils and Fats,69016.5,0.0,NEFT against GAN/2627/92747
+2026-10-18,PAY-0021,Payment,1010,Bank - Current Account,Ganga Oils and Fats,0.0,69016.5,NEFT against GAN/2627/92747
+2026-10-19,PAY-0022,Payment,2000,Trade Payables,Eastern Dairy Co,105546.0,0.0,NEFT against EAS/2627/52548
+2026-10-19,PAY-0022,Payment,1010,Bank - Current Account,Eastern Dairy Co,0.0,105546.0,NEFT against EAS/2627/52548
+2026-10-30,PAY-0023,Payment,2000,Trade Payables,Ganga Oils and Fats,76093.5,0.0,NEFT against GAN/2627/48350
+2026-10-30,PAY-0023,Payment,1010,Bank - Current Account,Ganga Oils and Fats,0.0,76093.5,NEFT against GAN/2627/48350
+2026-10-31,PAY-0024,Payment,2000,Trade Payables,FreshFarm Vegetables,38598.0,0.0,CHQ against FRE/2627/13751
+2026-10-31,PAY-0024,Payment,1010,Bank - Current Account,FreshFarm Vegetables,0.0,38598.0,CHQ against FRE/2627/13751
+2026-10-31,PAY-0025,Payment,2000,Trade Payables,Eastern Dairy Co,115437.0,0.0,NEFT against EAS/2627/66252
+2026-10-31,PAY-0025,Payment,1010,Bank - Current Account,Eastern Dairy Co,0.0,115437.0,NEFT against EAS/2627/66252
+2026-10-23,PAY-0026,Payment,2000,Trade Payables,FreshFarm Vegetables,30565.5,0.0,NEFT against FRE/2627/76756
+2026-10-23,PAY-0026,Payment,1010,Bank - Current Account,FreshFarm Vegetables,0.0,30565.5,NEFT against FRE/2627/76756
+2026-10-31,PAY-0027,Payment,2000,Trade Payables,FreshFarm Vegetables,42483.0,0.0,NEFT against FRE/2627/39357
+2026-10-31,PAY-0027,Payment,1010,Bank - Current Account,FreshFarm Vegetables,0.0,42483.0,NEFT against FRE/2627/39357
+2026-10-18,PAY-0028,Payment,2000,Trade Payables,Ganga Oils and Fats,78487.5,0.0,NEFT against GAN/2627/62959
+2026-10-18,PAY-0028,Payment,1010,Bank - Current Account,Ganga Oils and Fats,0.0,78487.5,NEFT against GAN/2627/62959
+2026-10-21,PAY-0029,Payment,2000,Trade Payables,Metro Cleaning Supplies,34503.2,0.0,NEFT against MET/2627/45267
+2026-10-21,PAY-0029,Payment,1010,Bank - Current Account,Metro Cleaning Supplies,0.0,34503.2,NEFT against MET/2627/45267
+2026-10-06,PAY-0030,Payment,2000,Trade Payables,Odisha Spice Traders,125800.0,0.0,NEFT against OB-006
+2026-10-06,PAY-0030,Payment,1010,Bank - Current Account,Odisha Spice Traders,0.0,125800.0,NEFT against OB-006
+2026-10-01,EXP-001,Expense,6100,Rent,Landlord - Ruby Estates (fictional),180000.0,0.0,Rent
+2026-10-01,EXP-001,Expense,1010,Bank - Current Account,Landlord - Ruby Estates (fictional),0.0,180000.0,Rent
+2026-10-31,EXP-002,Expense,6000,Salaries,Payroll October,640000.0,0.0,Salaries
+2026-10-31,EXP-002,Expense,1010,Bank - Current Account,Payroll October,0.0,640000.0,Salaries
+2026-10-12,EXP-003,Expense,6300,Freight and Delivery,Local delivery fleet,92000.0,0.0,Freight
+2026-10-12,EXP-003,Expense,1010,Bank - Current Account,Local delivery fleet,0.0,92000.0,Freight
+2026-10-20,EXP-004,Expense,6400,Professional Fees,Statutory audit fee - part,45000.0,0.0,Professional fees
+2026-10-20,EXP-004,Expense,1010,Bank - Current Account,Statutory audit fee - part,0.0,45000.0,Professional fees
+2026-10-31,ADJ-01,Adjustment,6500,Bank Charges,Bank,1000.0,0.0,Bank charges per statement (incl 18% GST)
+2026-10-31,ADJ-01,Adjustment,1300,Input CGST,Bank,90.0,0.0,Bank charges per statement (incl 18% GST)
+2026-10-31,ADJ-01,Adjustment,1301,Input SGST,Bank,90.0,0.0,Bank charges per statement (incl 18% GST)
+2026-10-31,ADJ-01,Adjustment,1010,Bank - Current Account,Bank,0.0,1180.0,Bank charges per statement (incl 18% GST)
+2026-10-31,ADJ-02,Adjustment,1010,Bank - Current Account,Bank,850.0,0.0,Interest on sweep deposit
+2026-10-31,ADJ-02,Adjustment,7000,Interest Income,Bank,0.0,850.0,Interest on sweep deposit
+2026-10-31,ADJ-03,Adjustment,1010,Bank - Current Account,Unallocated,23600.0,0.0,"Unidentified UPI credit parked in suspense (Trade Receivables, unallocated)"
+2026-10-31,ADJ-03,Adjustment,1100,Trade Receivables,Unallocated,0.0,23600.0,"Unidentified UPI credit parked in suspense (Trade Receivables, unallocated)"
+2026-10-31,ADJ-04,Adjustment,6200,Electricity,CESC (estimate),58000.0,0.0,Electricity October - bill not yet received (accrual)
+2026-10-31,ADJ-04,Adjustment,2300,Accrued Expenses,CESC (estimate),0.0,58000.0,Electricity October - bill not yet received (accrual)
+2026-10-31,ADJ-05,Adjustment,1400,Prepaid Expenses,Ruby Estates (fictional),18000.0,0.0,TDS 194-I @10% on October rent
+2026-10-31,ADJ-05,Adjustment,2200,TDS Payable,Ruby Estates (fictional),0.0,18000.0,TDS 194-I @10% on October rent
+2026-10-31,ADJ-06,Adjustment,1400,Prepaid Expenses,Odisha Spice Traders,125800.0,0.0,Duplicate vendor payment reclassified as recoverable advance
+2026-10-31,ADJ-06,Adjustment,2000,Trade Payables,Odisha Spice Traders,0.0,125800.0,Duplicate vendor payment reclassified as recoverable advance
+2026-10-31,ADJ-07,Adjustment,1200,Inventory,,110000.0,0.0,Closing stock as per physical count
+2026-10-31,ADJ-07,Adjustment,5100,Change in Inventory,,0.0,110000.0,Closing stock as per physical count
+2026-10-31,ADJ-08,Adjustment,1400,Prepaid Expenses,GST,23672.4,0.0,ITC on bills missing in GSTR-2B moved to hold
+2026-10-31,ADJ-08,Adjustment,1300,Input CGST,GST,0.0,11836.2,ITC on bills missing in GSTR-2B moved to hold
+2026-10-31,ADJ-08,Adjustment,1301,Input SGST,GST,0.0,11836.2,ITC on bills missing in GSTR-2B moved to hold

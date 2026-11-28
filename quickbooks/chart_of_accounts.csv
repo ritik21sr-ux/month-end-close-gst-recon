@@ -1,0 +1,24 @@
+AccountNumber,AccountName
+1010,Bank - Current Account
+1100,Trade Receivables
+1200,Inventory
+1300,Input CGST
+1301,Input SGST
+1302,Input IGST
+1400,Prepaid Expenses
+2000,Trade Payables
+2100,Output CGST
+2101,Output SGST
+2200,TDS Payable
+2300,Accrued Expenses
+3000,Equity and Reserves
+4000,Sales - Foodservice
+5000,Purchases
+5100,Change in Inventory
+6000,Salaries
+6100,Rent
+6200,Electricity
+6300,Freight and Delivery
+6400,Professional Fees
+6500,Bank Charges
+7000,Interest Income

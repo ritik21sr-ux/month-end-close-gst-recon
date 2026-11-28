@@ -1,0 +1,72 @@
+gstin,bill,vendor_books,vendor_2b,taxable_books,taxable_2b,itc_books,itc_2b,status
+19AABA1000F1Z0,BEN/2627/15249,Bengal Agro Supplies,Bengal Agro Supplies,44430.0,44430.0,2221.5,2221.5,Matched
+19AABA1000F1Z0,BEN/2627/1593,Bengal Agro Supplies,Bengal Agro Supplies,67080.0,67080.0,3354.0,3354.0,Matched
+19AABA1000F1Z0,BEN/2627/32340,Bengal Agro Supplies,Bengal Agro Supplies,69900.0,69900.0,3495.0,3495.0,Matched
+19AABA1000F1Z0,BEN/2627/36558,Bengal Agro Supplies,Bengal Agro Supplies,67140.0,67140.0,3357.0,3357.0,Matched
+19AABA1000F1Z0,BEN/2627/57119,Bengal Agro Supplies,Bengal Agro Supplies,67660.0,67660.0,3383.0,3383.0,Matched
+19AABA1000F1Z0,BEN/2627/6260,Bengal Agro Supplies,Bengal Agro Supplies,50060.0,50060.0,2503.0,2503.0,Matched
+19AABA1000F1Z0,BEN/2627/78623,Bengal Agro Supplies,Bengal Agro Supplies,113070.0,113070.0,5653.5,5653.5,Matched
+19AABA1000F1Z0,BEN/2627/81053,Bengal Agro Supplies,Bengal Agro Supplies,55570.0,55570.0,2778.5,2778.5,Matched
+19AABA1000F1Z0,BEN/2627/90341,Bengal Agro Supplies,Bengal Agro Supplies,72950.0,72950.0,3647.5,3647.5,Matched
+19AABA1000F1Z0,BEN/2627/97954,Bengal Agro Supplies,Bengal Agro Supplies,115700.0,115700.0,5785.0,5785.0,Matched
+19AABA1000F1Z0,BEN/2627/99044,Bengal Agro Supplies,Bengal Agro Supplies,55350.0,55350.0,2767.5,2767.5,Matched
+19AABB1037F1Z1,EAS/2627/11562,Eastern Dairy Co,Eastern Dairy Co,44230.0,44230.0,2211.5,2211.5,Matched
+19AABB1037F1Z1,EAS/2627/17127,Eastern Dairy Co,Eastern Dairy Co,79020.0,79020.0,3951.0,3951.0,Matched
+19AABB1037F1Z1,EAS/2627/27231,Eastern Dairy Co,Eastern Dairy Co,59180.0,59180.0,2959.0,2959.0,Matched
+19AABB1037F1Z1,EAS/2627/40326,Eastern Dairy Co,,101360.0,,5068.0,0.0,"In books, not in 2B - ITC on hold, follow up vendor"
+19AABB1037F1Z1,EAS/2627/52548,Eastern Dairy Co,Eastern Dairy Co,100520.0,100520.0,5026.0,5026.0,Matched
+19AABB1037F1Z1,EAS/2627/63333,Eastern Dairy Co,Eastern Dairy Co,95260.0,95260.0,4763.0,4763.0,Matched
+19AABB1037F1Z1,EAS/2627/66252,Eastern Dairy Co,Eastern Dairy Co,109940.0,109940.0,5497.0,5497.0,Matched
+19AABB1037F1Z1,EAS/2627/67321,Eastern Dairy Co,Eastern Dairy Co,99330.0,99330.0,4966.5,4966.5,Matched
+19AABB1037F1Z1,EAS/2627/8651,Eastern Dairy Co,Eastern Dairy Co,66560.0,66560.0,3328.0,3328.0,Matched
+19AABC1074F1Z2,GAN/2627/22545,Ganga Oils and Fats,Ganga Oils and Fats,115320.0,115320.0,5766.0,5766.0,Matched
+19AABC1074F1Z2,GAN/2627/23730,Ganga Oils and Fats,Ganga Oils and Fats,109820.0,109820.0,5491.0,5491.0,Matched
+19AABC1074F1Z2,GAN/2627/2492,Ganga Oils and Fats,Ganga Oils and Fats,110010.0,110010.0,5500.5,5500.5,Matched
+19AABC1074F1Z2,GAN/2627/26864,Ganga Oils and Fats,Ganga Oils and Fats,37160.0,37160.0,1858.0,1858.0,Matched
+19AABC1074F1Z2,GAN/2627/30815,Ganga Oils and Fats,Ganga Oils and Fats,31510.0,31510.0,1575.5,1575.5,Matched
+19AABC1074F1Z2,GAN/2627/48350,Ganga Oils and Fats,Ganga Oils and Fats,72470.0,72470.0,3623.5,3623.5,Matched
+19AABC1074F1Z2,GAN/2627/62959,Ganga Oils and Fats,Ganga Oils and Fats,74750.0,74750.0,3737.5,3737.5,Matched
+19AABC1074F1Z2,GAN/2627/68068,Ganga Oils and Fats,Ganga Oils and Fats,118100.0,118100.0,5905.0,5905.0,Matched
+19AABC1074F1Z2,GAN/2627/74917,Ganga Oils and Fats,Ganga Oils and Fats,84820.0,84820.0,4241.0,4241.0,Matched
+19AABC1074F1Z2,GAN/2627/88738,Ganga Oils and Fats,Ganga Oils and Fats,63850.0,63850.0,3192.5,3192.5,Matched
+19AABC1074F1Z2,GAN/2627/92747,Ganga Oils and Fats,Ganga Oils and Fats,65730.0,65730.0,3286.5,3286.5,Matched
+19AABD1111F1Z3,KOL/2627/15460,Kolkata Packaging Works,Kolkata Packaging Works,69530.0,69530.0,12515.4,12515.4,Matched
+19AABD1111F1Z3,KOL/2627/18014,Kolkata Packaging Works,Kolkata Packaging Works,31590.0,31590.0,5686.2,5686.2,Matched
+19AABD1111F1Z3,KOL/2627/1926,Kolkata Packaging Works,Kolkata Packaging Works,106910.0,106910.0,19243.8,19243.8,Matched
+19AABD1111F1Z3,KOL/2627/44565,Kolkata Packaging Works,,70480.0,,12686.4,0.0,"In books, not in 2B - ITC on hold, follow up vendor"
+19AABD1111F1Z3,KOL/2627/58569,Kolkata Packaging Works,Kolkata Packaging Works,102280.0,102280.0,18410.4,18410.4,Matched
+19AABD1111F1Z3,KOL/2627/59355,Kolkata Packaging Works,Kolkata Packaging Works,85040.0,85040.0,15307.2,15307.2,Matched
+19AABD1111F1Z3,KOL/2627/6068,Kolkata Packaging Works,Kolkata Packaging Works,42470.0,42470.0,7644.6,7644.6,Matched
+19AABD1111F1Z3,KOL/2627/74411,Kolkata Packaging Works,Kolkata Packaging Works,116840.0,116840.0,21031.2,21031.2,Matched
+19AABE1148F1Z4,FRE/2627/1285,FreshFarm Vegetables,FreshFarm Vegetables,52880.0,52880.0,2644.0,2644.0,Matched
+19AABE1148F1Z4,FRE/2627/13751,FreshFarm Vegetables,FreshFarm Vegetables,36760.0,36760.0,1838.0,1838.0,Matched
+19AABE1148F1Z4,FRE/2627/14732,FreshFarm Vegetables,FreshFarm Vegetables,21820.0,21820.0,1091.0,1091.0,Matched
+19AABE1148F1Z4,FRE/2627/39357,FreshFarm Vegetables,FreshFarm Vegetables,40460.0,40460.0,2023.0,2023.0,Matched
+19AABE1148F1Z4,FRE/2627/47318,FreshFarm Vegetables,FreshFarm Vegetables,48710.0,48710.0,2435.5,2435.5,Matched
+19AABE1148F1Z4,FRE/2627/59920,FreshFarm Vegetables,FreshFarm Vegetables,104050.0,104050.0,5202.5,5202.5,Matched
+19AABE1148F1Z4,FRE/2627/63342,FreshFarm Vegetables,FreshFarm Vegetables,44100.0,44100.0,2205.0,2205.0,Matched
+19AABE1148F1Z4,FRE/2627/76756,FreshFarm Vegetables,FreshFarm Vegetables,29110.0,29110.0,1455.5,1455.5,Matched
+19AABE1148F1Z4,FRE/2627/77166,FreshFarm Vegetables,,118360.0,,5918.0,0.0,"In books, not in 2B - ITC on hold, follow up vendor"
+19AABE1148F1Z4,FRE/2627/98443,FreshFarm Vegetables,FreshFarm Vegetables,96700.0,96700.0,4835.0,4835.0,Matched
+19AABG1222F1Z6,CCL/2627/9001,,CoolChain Logistics,,38000.0,0.0,6840.0,"In 2B, not in books - get invoice, book it"
+19AABG1222F1Z6,COO/2627/47110,CoolChain Logistics,CoolChain Logistics,65940.0,65940.0,11869.2,11869.2,Matched
+19AABG1222F1Z6,COO/2627/53816,CoolChain Logistics,CoolChain Logistics,38930.0,38930.0,7007.4,7007.4,Matched
+19AABG1222F1Z6,COO/2627/55163,CoolChain Logistics,CoolChain Logistics,75590.0,75590.0,13606.2,13606.2,Matched
+19AABG1222F1Z6,COO/2627/9627,CoolChain Logistics,CoolChain Logistics,39940.0,39940.0,7189.2,7189.2,Matched
+19AABH1259F1Z7,MET/2627/31613,Metro Cleaning Supplies,Metro Cleaning Supplies,29180.0,29180.0,5252.4,5252.4,Matched
+19AABH1259F1Z7,MET/2627/45267,Metro Cleaning Supplies,Metro Cleaning Supplies,29240.0,29240.0,5263.2,5263.2,Matched
+19AABH1259F1Z7,MET/2627/49528,Metro Cleaning Supplies,Metro Cleaning Supplies,76440.0,81440.0,13759.2,14659.2,Value mismatch - ask vendor to amend
+19AABH1259F1Z7,MET/2627/50936,Metro Cleaning Supplies,Metro Cleaning Supplies,89050.0,89050.0,16029.0,16029.0,Matched
+19AABH1259F1Z7,MET/2627/59439,Metro Cleaning Supplies,Metro Cleaning Supplies,79060.0,79060.0,14230.8,14230.8,Matched
+19AABH1259F1Z7,MET/2627/65329,Metro Cleaning Supplies,Metro Cleaning Supplies,81330.0,81330.0,14639.4,14639.4,Matched
+19AABH1259F1Z7,MET/2627/65925,Metro Cleaning Supplies,Metro Cleaning Supplies,66860.0,66860.0,12034.8,12034.8,Matched
+19AABH1259F1Z7,MET/2627/67212,Metro Cleaning Supplies,Metro Cleaning Supplies,113510.0,113510.0,20431.8,20431.8,Matched
+19AABH1259F1Z7,MET/2627/83435,Metro Cleaning Supplies,Metro Cleaning Supplies,44200.0,44200.0,7956.0,7956.0,Matched
+21AABF1185F1Z5,ODI/2627/41434,Odisha Spice Traders,Odisha Spice Traders,91720.0,91720.0,4586.0,4586.0,Matched
+21AABF1185F1Z5,ODI/2627/50261,Odisha Spice Traders,Odisha Spice Traders,42830.0,42830.0,2141.5,2141.5,Matched
+21AABF1185F1Z5,ODI/2627/60037,Odisha Spice Traders,Odisha Spice Traders,61890.0,61890.0,3094.5,3094.5,Matched
+21AABF1185F1Z5,ODI/2627/70046,Odisha Spice Traders,Odisha Spice Traders,100580.0,100580.0,5029.0,5029.0,Matched
+21AABF1185F1Z5,ODI/2627/72322,Odisha Spice Traders,Odisha Spice Traders,65600.0,65600.0,3280.0,3280.0,Matched
+21AABF1185F1Z5,ODI/2627/79824,Odisha Spice Traders,Odisha Spice Traders,95490.0,95490.0,4774.5,4774.5,Matched
+21AABF1185F1Z5,ODI/2627/8214,Odisha Spice Traders,Odisha Spice Traders,78600.0,78600.0,3930.0,3930.0,Matched
+21AABF1185F1Z5,ODI/2627/9919,Odisha Spice Traders,Odisha Spice Traders,35850.0,35850.0,1792.5,1792.5,Matched

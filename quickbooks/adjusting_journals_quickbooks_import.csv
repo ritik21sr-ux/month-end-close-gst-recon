@@ -1,0 +1,20 @@
+JournalNo,JournalDate,AccountName,Debits,Credits,Description,Name
+ADJ-01,31/10/2026,Bank Charges,1000.0,,Bank charges per statement (incl 18% GST),Bank
+ADJ-01,31/10/2026,Input CGST,90.0,,Bank charges per statement (incl 18% GST),Bank
+ADJ-01,31/10/2026,Input SGST,90.0,,Bank charges per statement (incl 18% GST),Bank
+ADJ-01,31/10/2026,Bank - Current Account,,1180.0,Bank charges per statement (incl 18% GST),Bank
+ADJ-02,31/10/2026,Bank - Current Account,850.0,,Interest on sweep deposit,Bank
+ADJ-02,31/10/2026,Interest Income,,850.0,Interest on sweep deposit,Bank
+ADJ-03,31/10/2026,Bank - Current Account,23600.0,,"Unidentified UPI credit parked in suspense (Trade Receivables, unallocated)",Unallocated
+ADJ-03,31/10/2026,Trade Receivables,,23600.0,"Unidentified UPI credit parked in suspense (Trade Receivables, unallocated)",Unallocated
+ADJ-04,31/10/2026,Electricity,58000.0,,Electricity October - bill not yet received (accrual),CESC (estimate)
+ADJ-04,31/10/2026,Accrued Expenses,,58000.0,Electricity October - bill not yet received (accrual),CESC (estimate)
+ADJ-05,31/10/2026,Prepaid Expenses,18000.0,,TDS 194-I @10% on October rent,Ruby Estates (fictional)
+ADJ-05,31/10/2026,TDS Payable,,18000.0,TDS 194-I @10% on October rent,Ruby Estates (fictional)
+ADJ-06,31/10/2026,Prepaid Expenses,125800.0,,Duplicate vendor payment reclassified as recoverable advance,Odisha Spice Traders
+ADJ-06,31/10/2026,Trade Payables,,125800.0,Duplicate vendor payment reclassified as recoverable advance,Odisha Spice Traders
+ADJ-07,31/10/2026,Inventory,110000.0,,Closing stock as per physical count,
+ADJ-07,31/10/2026,Change in Inventory,,110000.0,Closing stock as per physical count,
+ADJ-08,31/10/2026,Prepaid Expenses,23672.4,,ITC on bills missing in GSTR-2B moved to hold,GST
+ADJ-08,31/10/2026,Input CGST,,11836.2,ITC on bills missing in GSTR-2B moved to hold,GST
+ADJ-08,31/10/2026,Input SGST,,11836.2,ITC on bills missing in GSTR-2B moved to hold,GST

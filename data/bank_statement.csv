@@ -1,0 +1,95 @@
+value_date,reference,description,credit,debit
+2026-10-01,EXP-001,Landlord - Ruby Estates (fictional) Rent,0.0,180000.0
+2026-10-01,RCPT-0002,Hooghly Grill House Against SI-09006,132200.0,0.0
+2026-10-01,RCPT-0004,Kathi Junction Against SI-09002,143200.0,0.0
+2026-10-02,RCPT-0001,Park Lane Bistro Against SI-09005,108700.0,0.0
+2026-10-02,RCPT-0010,New Town Eats Against SI-09022,99800.0,0.0
+2026-10-02,RCPT-0011,Biryani Bari Against SI-09010,41400.0,0.0
+2026-10-02,RCPT-0012,The Tiffin Room Against SI-09011,121500.0,0.0
+2026-10-02,RCPT-0013,Spice Story Against SI-09024,87800.0,0.0
+2026-10-03,PAY-0001,Bengal Agro Supplies CHQ against OB-001,0.0,139000.0
+2026-10-03,PAY-0002,Eastern Dairy Co NEFT against OB-002,0.0,131800.0
+2026-10-03,PAY-0004,Kolkata Packaging Works NEFT against OB-004,0.0,174500.0
+2026-10-03,PAY-0007,CoolChain Logistics NEFT against OB-007,0.0,183800.0
+2026-10-03,RCPT-0005,Chai and Chaat Hub Against SI-09015,80800.0,0.0
+2026-10-03,RCPT-0006,Burger Lab Kolkata Against SI-09018,126000.0,0.0
+2026-10-03,RCPT-0007,Park Lane Bistro Against SI-09004,106800.0,0.0
+2026-10-03,RCPT-0008,Chai and Chaat Hub Against SI-09014,116500.0,0.0
+2026-10-03,RCPT-0015,Burger Lab Kolkata Against SI-09019,43000.0,0.0
+2026-10-03,RCPT-0019,New Town Eats Against SI-09023,91100.0,0.0
+2026-10-04,PAY-0006,Odisha Spice Traders NEFT against OB-006,0.0,125800.0
+2026-10-04,RCPT-0003,Hooghly Grill House Against SI-09007,132800.0,0.0
+2026-10-04,RCPT-0014,Bowl Theory Cafe Against SI-09001,100300.0,0.0
+2026-10-05,RCPT-0009,Green Leaf Kitchen Against SI-09016,75100.0,0.0
+2026-10-06,PAY-0005,FreshFarm Vegetables NEFT against OB-005,0.0,160400.0
+2026-10-06,PAY-0030,Odisha Spice Traders NEFT against OB-006,0.0,125800.0
+2026-10-07,RCPT-0017,The Tiffin Room Against SI-09012,87700.0,0.0
+2026-10-12,PAY-0003,Ganga Oils and Fats NEFT against OB-003,0.0,140600.0
+2026-10-13,EXP-003,Local delivery fleet Freight,0.0,92000.0
+2026-10-13,RCPT-0025,Park Lane Bistro Against SI-10103,26617.5,0.0
+2026-10-14,RCPT-0031,Spice Story Against SI-10167,20128.5,0.0
+2026-10-15,RCPT-0036,The Tiffin Room Against SI-10128,44268.0,0.0
+2026-10-15,RCPT-0037,Momo Street Co Against SI-10140,41800.5,0.0
+2026-10-15,RCPT-0038,Burger Lab Kolkata Against SI-10174,51933.0,0.0
+2026-10-16,RCPT-0016,Salt Lake Diner Against SI-09008,40300.0,0.0
+2026-10-16,RCPT-0021,Green Leaf Kitchen Against SI-10087,38314.6,0.0
+2026-10-16,RCPT-0039,Biryani Bari Against SI-10013,38845.6,0.0
+2026-10-16,RCPT-0041,Hooghly Grill House Against SI-10125,22951.0,0.0
+2026-10-16,RCPT-0042,Kathi Junction Against SI-10164,62422.0,0.0
+2026-10-17,PAY-0013,Eastern Dairy Co NEFT against EAS/2627/17127,0.0,82971.0
+2026-10-17,PAY-0014,Ganga Oils and Fats CHQ against GAN/2627/23730,0.0,115311.0
+2026-10-18,PAY-0021,Ganga Oils and Fats NEFT against GAN/2627/92747,0.0,69016.5
+2026-10-18,PAY-0028,Ganga Oils and Fats NEFT against GAN/2627/62959,0.0,78487.5
+2026-10-18,RCPT-0047,New Town Eats Against SI-10119,52909.5,0.0
+2026-10-19,PAY-0022,Eastern Dairy Co NEFT against EAS/2627/52548,0.0,105546.0
+2026-10-19,RCPT-0048,Burger Lab Kolkata Against SI-10008,36319.5,0.0
+2026-10-20,EXP-004,Statutory audit fee - part Professional fees,0.0,45000.0
+2026-10-20,PAY-0011,Eastern Dairy Co CHQ against EAS/2627/67321,0.0,104296.5
+2026-10-20,PAY-0020,FreshFarm Vegetables NEFT against FRE/2627/63342,0.0,46305.0
+2026-10-20,RCPT-0034,Hooghly Grill House Against SI-10081,23520.0,0.0
+2026-10-20,RCPT-0035,Burger Lab Kolkata Against SI-10098,62937.0,0.0
+2026-10-20,RCPT-0051,Kathi Junction Against SI-10149,47271.0,0.0
+2026-10-21,PAY-0008,Metro Cleaning Supplies NEFT against OB-008,0.0,147700.0
+2026-10-21,RCPT-0040,Green Leaf Kitchen Against SI-10057,36057.0,0.0
+2026-10-22,PAY-0029,Metro Cleaning Supplies NEFT against MET/2627/45267,0.0,34503.2
+2026-10-22,RCPT-0022,The Tiffin Room Against SI-10156,25016.0,0.0
+2026-10-23,PAY-0026,FreshFarm Vegetables NEFT against FRE/2627/76756,0.0,30565.5
+2026-10-23,RCPT-0018,Kathi Junction Against SI-09003,146100.0,0.0
+2026-10-23,RCPT-0023,New Town Eats Against SI-10159,11928.0,0.0
+2026-10-23,RCPT-0044,The Tiffin Room Against SI-10023,60721.5,0.0
+2026-10-24,PAY-0017,Odisha Spice Traders NEFT against ODI/2627/60037,0.0,64984.5
+2026-10-25,PAY-0016,Odisha Spice Traders NEFT against ODI/2627/41434,0.0,96306.0
+2026-10-25,RCPT-0028,Chai and Chaat Hub Against SI-10052,38745.0,0.0
+2026-10-25,RCPT-0029,Park Lane Bistro Against SI-10074,14857.5,0.0
+2026-10-25,RCPT-0030,Park Lane Bistro Against SI-10147,20380.5,0.0
+2026-10-26,PAY-0019,Metro Cleaning Supplies NEFT against MET/2627/59439,0.0,93290.8
+2026-10-26,RCPT-0032,Chai and Chaat Hub Against SI-10033,32077.5,0.0
+2026-10-26,RCPT-0033,Green Leaf Kitchen Against SI-10039,51282.0,0.0
+2026-10-26,RCPT-0053,Bowl Theory Cafe Against SI-10144,51576.0,0.0
+2026-10-27,UPI-UNKNOWN-7781,UPI credit - remitter not identified,23600.0,0.0
+2026-10-29,RCPT-0057,Green Leaf Kitchen Against SI-10180,58212.0,0.0
+2026-10-30,INT-OCT,Interest on sweep deposit,850.0,0.0
+2026-10-30,RCPT-0049,Salt Lake Diner Against SI-10104,40761.0,0.0
+2026-10-31,BANKCHG-OCT,Account maintenance + NEFT charges incl GST,0.0,1180.0
+2026-10-31,EXP-002,Payroll October Salaries,0.0,640000.0
+2026-10-31,PAY-0010,Ganga Oils and Fats NEFT against GAN/2627/74917,0.0,89061.0
+2026-10-31,PAY-0012,Odisha Spice Traders NEFT against ODI/2627/72322,0.0,68880.0
+2026-10-31,PAY-0018,Ganga Oils and Fats NEFT against GAN/2627/88738,0.0,67042.5
+2026-10-31,PAY-0023,Ganga Oils and Fats NEFT against GAN/2627/48350,0.0,76093.5
+2026-10-31,PAY-0024,FreshFarm Vegetables CHQ against FRE/2627/13751,0.0,38598.0
+2026-10-31,PAY-0025,Eastern Dairy Co NEFT against EAS/2627/66252,0.0,115437.0
+2026-10-31,PAY-0027,FreshFarm Vegetables NEFT against FRE/2627/39357,0.0,42483.0
+2026-10-31,RCPT-0024,Salt Lake Diner Against SI-10097,48310.5,0.0
+2026-10-31,RCPT-0026,New Town Eats Against SI-10162,36928.5,0.0
+2026-10-31,RCPT-0027,Hooghly Grill House Against SI-10015,30859.5,0.0
+2026-10-31,RCPT-0043,The Tiffin Room Against SI-10038,56332.5,0.0
+2026-10-31,RCPT-0045,Green Leaf Kitchen Against SI-10088,16632.0,0.0
+2026-10-31,RCPT-0046,Park Lane Bistro Against SI-10115,26218.5,0.0
+2026-10-31,RCPT-0050,Kathi Junction Against SI-10062,39039.0,0.0
+2026-10-31,RCPT-0052,Park Lane Bistro Against SI-10059,11833.5,0.0
+2026-10-31,RCPT-0054,The Tiffin Room Against SI-10163,26943.0,0.0
+2026-10-31,RCPT-0055,Park Lane Bistro Against SI-10043,35574.0,0.0
+2026-10-31,RCPT-0056,Bowl Theory Cafe Against SI-10061,21241.5,0.0
+2026-10-31,RCPT-0058,The Tiffin Room Against SI-10032,52353.0,0.0
+2026-10-31,RCPT-0059,Salt Lake Diner Against SI-10106,61509.0,0.0
+2026-10-31,RCPT-0060,Burger Lab Kolkata Against SI-10146,50379.0,0.0

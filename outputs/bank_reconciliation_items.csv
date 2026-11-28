@@ -1,0 +1,7 @@
+item,reference,date,amount
+Deposit in transit,RCPT-0020,2026-10-31,-24213.0
+"Cheque issued, not presented",PAY-0009,2026-10-27,126153.8
+"Cheque issued, not presented",PAY-0015,2026-10-31,62139.0
+"Credit in bank, not in books",UPI-UNKNOWN-7781,2026-10-27,23600.0
+Interest not booked,INT-OCT,2026-10-30,850.0
+Bank charges not booked,BANKCHG-OCT,2026-10-31,-1180.0
