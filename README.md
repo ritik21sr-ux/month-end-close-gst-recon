@@ -41,7 +41,6 @@ The same entries are in `quickbooks/adjusting_journals_quickbooks_import.csv`, l
 | `data/` | GL, bank statement, sales and purchase registers, GSTR-2B, vendor payments |
 | `outputs/` | Reconciliation results, ageing, trial balance, SQL control results |
 | `quickbooks/` | Journal-import CSV and chart of accounts |
-| `INTERVIEW_NOTES.md` | How to explain the close in an interview |
 
 ## Reproduce
 
