@@ -8,7 +8,7 @@ For this October 2026 example, the rent-TDS reference is:
 
 **Income-tax Act, 2025 — Section 393(1) [Table: Sl. No. 2(ii).D(b)]**
 
-The 10% rate applies to rent for land/building (including factory building), land appurtenant to a building, furniture or fittings when paid by a **specified person**. The threshold is ₹50,000 for a month or part of a month. The model assumes the fictional payer is a company (therefore a specified person), the landlord is resident, and the payment is for building rent. The relevant notified TDS section code is **1009**.
+The 10% rate applies to rent for land/building (including factory building), land appurtenant to a building, furniture or fittings when paid by a **specified person**. Section 402(37) defines a specified person to include any person other than an individual or HUF; it also covers individuals/HUFs above the stated prior-year turnover thresholds. The model assumes the fictional payer is a company (therefore a specified person), the landlord is resident, and the payment is for building rent. The threshold is ₹50,000 for a month or part of a month. The relevant notified TDS section code is **1009**.
 
 If the payer is not a specified person, Section 393(1) [Table: Sl. No. 2(i)] applies with a different rate. The rental asset and payer status must be checked before applying the example to real transactions.
 
@@ -16,6 +16,7 @@ If the payer is not a specified person, Section 393(1) [Table: Sl. No. 2(i)] app
 
 - Income-tax Department FAQs on the transition and section reference: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payments
 - Income-tax Act, 2025 Section 393 rent table: https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=468
+- Income-tax Act, 2025 definition of “specified person” (Section 402(37)): https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=507
 - Notified Income-tax Rules, 2026 TDS section code table: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=782
 
 ## Important accounting limitation
