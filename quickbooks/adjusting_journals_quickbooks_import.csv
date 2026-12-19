@@ -9,8 +9,8 @@ ADJ-03,31/10/2026,Bank - Current Account,23600.0,,"Unidentified UPI credit parke
 ADJ-03,31/10/2026,Trade Receivables,,23600.0,"Unidentified UPI credit parked in suspense (Trade Receivables, unallocated)",Unallocated
 ADJ-04,31/10/2026,Electricity,58000.0,,Electricity October - bill not yet received (accrual),CESC (estimate)
 ADJ-04,31/10/2026,Accrued Expenses,,58000.0,Electricity October - bill not yet received (accrual),CESC (estimate)
-ADJ-05,31/10/2026,Prepaid Expenses,18000.0,,TDS 194-I @10% on October rent,Ruby Estates (fictional)
-ADJ-05,31/10/2026,TDS Payable,,18000.0,TDS 194-I @10% on October rent,Ruby Estates (fictional)
+ADJ-05,31/10/2026,Prepaid Expenses,18000.0,,TDS u/s 393(1) [Table: Sl. No. 2(ii).D(b)] @10% on October land/building rent,Ruby Estates (fictional)
+ADJ-05,31/10/2026,TDS Payable,,18000.0,TDS u/s 393(1) [Table: Sl. No. 2(ii).D(b)] @10% on October land/building rent,Ruby Estates (fictional)
 ADJ-06,31/10/2026,Prepaid Expenses,125800.0,,Duplicate vendor payment reclassified as recoverable advance,Odisha Spice Traders
 ADJ-06,31/10/2026,Trade Payables,,125800.0,Duplicate vendor payment reclassified as recoverable advance,Odisha Spice Traders
 ADJ-07,31/10/2026,Inventory,110000.0,,Closing stock as per physical count,
